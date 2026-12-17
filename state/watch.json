@@ -948,6 +948,7 @@
 "asian-deans-forum-rising-stars": {
 "http": 200,
 "link": "https://risingstarsasia.org/guidelines.php",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -967,6 +968,7 @@
 "asterisk-ai-development-essay": {
 "http": 200,
 "link": "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1248,7 +1250,7 @@
 "bytedance-scholarship": {
 "http": 200,
 "link": "https://scholarship.bytedance.com/en",
-"missed": 2,
+"missed": 3,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1388,6 +1390,7 @@
 "chen-science-prize": {
 "http": 200,
 "link": "https://chen.secure-platform.com/a/solicitations/198/home",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1633,9 +1636,9 @@
 "signals": []
 },
 "coefficient-giving-tais": {
-"http": 200,
+"http": -1,
 "link": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
-"reach": "ok",
+"reach": "robots",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -1795,6 +1798,7 @@
 "cover-dissertation-award": {
 "http": 200,
 "link": "https://www.itsoc.org/honors/cover-award",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1815,7 +1819,6 @@
 "cra-early-career-awards": {
 "http": 200,
 "link": "https://cra.org/crn/2026/11/nominations-open-for-2027-cra-early-career-awards/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1824,9 +1827,9 @@
 ]
 },
 "cra-trustworthy-ai-fellowship": {
-"http": -1,
+"http": 200,
 "link": "https://cra.jotform.com/260906639895171",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -1880,6 +1883,7 @@
 "daad-ainet": {
 "http": 200,
 "link": "https://www.daad.de/en/the-daad/postdocnet/details-and-application/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1887,6 +1891,7 @@
 "daad-heilbronn-ai-fellowship": {
 "http": 200,
 "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57883183",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1896,6 +1901,7 @@
 "daad-korea": {
 "http": 200,
 "link": "https://www.daad-korea.org",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1907,6 +1913,7 @@
 "daad-research-grants": {
 "http": 200,
 "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742121",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -2647,7 +2654,12 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"closed"
+"02-02",
+"03-03",
+"06-04",
+"09-02",
+"11-03",
+"12-04"
 ]
 },
 "global-challenges-project": {
@@ -2662,6 +2674,7 @@
 "global-undergraduate-awards": {
 "http": 200,
 "link": "https://undergraduateawards.com/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2843,6 +2856,7 @@
 "gsoc-2027": {
 "http": 200,
 "link": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2915,6 +2929,7 @@
 "helmholtz-visiting-researcher": {
 "http": 200,
 "link": "https://www.research-in-germany.org/research-funding/funding-programmes/helmholtz-visiting-researcher-grant.html",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3031,6 +3046,7 @@
 "horizon-cl4-2027-frontier-ai-safe": {
 "http": 200,
 "link": "https://www.horizon-europe.gouv.fr/eu-frontier-ai-initiative-developing-frontier-ai-solutions-are-safe-and-computationally-efficient",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3038,6 +3054,7 @@
 "horizon-cl4-2027-human-ai-collaboration": {
 "http": 200,
 "link": "https://www.horizon-europe.gouv.fr/new-approaches-humanai-collaboration-workforce-future-ria-made-europe-and-ai-data-and-robotics",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -4122,6 +4139,7 @@
 "kisti-beginner": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/cbsyj/cbsyjsg",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -4129,6 +4147,7 @@
 "kisti-hangang-creative-grand": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1426",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4142,6 +4161,7 @@
 "kisti-hangang-exploratory": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1423",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4152,6 +4172,7 @@
 "kisti-neuron": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1421",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5111,6 +5132,7 @@
 "msit-ai-digital-paper": {
 "http": 200,
 "link": "https://www.theteams.kr/activities/page/327842/lc",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5771,9 +5793,9 @@
 "signals": []
 },
 "optimization-grand-challenge": {
-"http": 200,
+"http": 403,
 "link": "https://optichallenge.com/",
-"reach": "empty",
+"reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -6611,7 +6633,7 @@
 "school-cn3ss": {
 "http": 200,
 "link": "https://www.ulster.ac.uk/conference/isrc-cn3-summer-school",
-"missed": 2,
+"missed": 3,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7016,6 +7038,7 @@
 "school-viamadrid": {
 "http": 200,
 "link": "https://viamadrid.csic.es/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -7089,9 +7112,9 @@
 "signals": []
 },
 "sema-savings": {
-"http": -1,
+"http": 200,
 "link": "https://www.sema.or.kr/sema/main/contents.do?menuNo=200464",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -7717,6 +7740,7 @@
 "tri-university-research-program": {
 "http": 200,
 "link": "https://www.tri.global/news/advancing-collaborative-research-introducing-urp-30",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
