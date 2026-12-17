@@ -948,6 +948,7 @@
 "asian-deans-forum-rising-stars": {
 "http": 200,
 "link": "https://risingstarsasia.org/guidelines.php",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -967,6 +968,7 @@
 "asterisk-ai-development-essay": {
 "http": 200,
 "link": "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1010,7 +1012,6 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"12-15",
 "open",
 "rolling"
 ]
@@ -1020,9 +1021,7 @@
 "link": "https://aws.amazon.com/education/awseducate/",
 "reach": "ok",
 "seen": "2026-12-17",
-"signals": [
-"12-15"
-]
+"signals": []
 },
 "aws-open-source-credits": {
 "http": 200,
@@ -1251,6 +1250,7 @@
 "bytedance-scholarship": {
 "http": 200,
 "link": "https://scholarship.bytedance.com/en",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1390,6 +1390,7 @@
 "chen-science-prize": {
 "http": 200,
 "link": "https://chen.secure-platform.com/a/solicitations/198/home",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1637,9 +1638,9 @@
 "signals": []
 },
 "coefficient-giving-tais": {
-"http": 200,
+"http": -1,
 "link": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
-"reach": "ok",
+"reach": "robots",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -1799,6 +1800,7 @@
 "cover-dissertation-award": {
 "http": 200,
 "link": "https://www.itsoc.org/honors/cover-award",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1817,16 +1819,19 @@
 ]
 },
 "cra-early-career-awards": {
-"http": 403,
+"http": 200,
 "link": "https://cra.org/crn/2026/11/nominations-open-for-2027-cra-early-career-awards/",
-"reach": "blocked",
+"reach": "ok",
 "seen": "2026-12-17",
-"signals": []
+"signals": [
+"2027-01-31",
+"open"
+]
 },
 "cra-trustworthy-ai-fellowship": {
-"http": -1,
+"http": 200,
 "link": "https://cra.jotform.com/260906639895171",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -2159,7 +2164,6 @@
 "ellis-mobility": {
 "http": 200,
 "link": "https://ellis.eu/research/phd-postdoc/mobility-programs",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2169,7 +2173,6 @@
 "ellis-phd-award": {
 "http": 200,
 "link": "https://ellis.eu/research/phd-postdoc/phd-award",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2179,7 +2182,6 @@
 "ellis-phd-program": {
 "http": 200,
 "link": "https://ellis.eu/news/ellis-phd-program-call-for-applications-2026",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2650,7 +2652,12 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"closed"
+"02-02",
+"03-03",
+"06-04",
+"09-02",
+"11-03",
+"12-04"
 ]
 },
 "global-challenges-project": {
@@ -2665,6 +2672,7 @@
 "global-undergraduate-awards": {
 "http": 200,
 "link": "https://undergraduateawards.com/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4126,6 +4134,7 @@
 "kisti-beginner": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/cbsyj/cbsyjsg",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -4133,6 +4142,7 @@
 "kisti-hangang-creative-grand": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1426",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4146,6 +4156,7 @@
 "kisti-hangang-exploratory": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1423",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4156,6 +4167,7 @@
 "kisti-neuron": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1421",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5115,6 +5127,7 @@
 "msit-ai-digital-paper": {
 "http": 200,
 "link": "https://www.theteams.kr/activities/page/327842/lc",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5775,9 +5788,9 @@
 "signals": []
 },
 "optimization-grand-challenge": {
-"http": 200,
+"http": 403,
 "link": "https://optichallenge.com/",
-"reach": "empty",
+"reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -6016,6 +6029,7 @@
 "posco-overseas-phd": {
 "http": 200,
 "link": "https://futurechosun.com/archives/146718",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -6615,6 +6629,7 @@
 "school-cn3ss": {
 "http": 200,
 "link": "https://www.ulster.ac.uk/conference/isrc-cn3-summer-school",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7019,6 +7034,7 @@
 "school-viamadrid": {
 "http": 200,
 "link": "https://viamadrid.csic.es/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -7092,9 +7108,9 @@
 "signals": []
 },
 "sema-savings": {
-"http": -1,
+"http": 200,
 "link": "https://www.sema.or.kr/sema/main/contents.do?menuNo=200464",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -7722,6 +7738,7 @@
 "tri-university-research-program": {
 "http": 200,
 "link": "https://www.tri.global/news/advancing-collaborative-research-introducing-urp-30",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
