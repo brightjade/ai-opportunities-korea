@@ -1,0 +1,15 @@
+name: 프로그램 추가
+description: 목록에 없는 프로그램을 알려 주세요
+title: "[추가] "
+labels: [추가]
+body:
+  - type: input
+    id: link
+    attributes: {label: 공식 페이지 주소}
+    validations: {required: true}
+  - type: input
+    id: deadline
+    attributes: {label: 마감, placeholder: "2027-03-15, 상시, 또는 모름"}
+  - type: textarea
+    id: more
+    attributes: {label: 받는 것과 자격, description: "아는 만큼만 적어 주세요"}

@@ -1,0 +1,37 @@
+# 고치고 더하기
+
+데이터는 `data/programs.jsonl` 하나다. 한 줄이 프로그램 하나다.
+
+```sh
+python3 -m opps find qualcomm                       # 이미 있는지 본다
+python3 -m opps set <id> deadline=2027-03-15 deadline_kind=official status=open source=official
+python3 -m opps add new.jsonl                       # 새 줄. 빠진 칸은 기본값으로 채운다
+python3 -m opps check && python3 -m unittest -q
+```
+
+`set`은 확인한 날(`checked`)을 오늘로 바꾸고 `마감 재확인` 표시를 지운다.
+
+## 넣는 기준
+
+- AI 연구자가 **지원하거나 신청해서** 무언가를 받는 것. 일반 채용, 유료 강의, 회사 창업 지원은 넣지 않는다.
+- 한국에서 안 되는 것도 유명하면 넣고 `korea`를 `no`로 둔다.
+- 공식 페이지를 직접 보고 적는다. 못 봤으면 `source`를 그대로 적는다.
+
+## 칸
+
+| 칸 | 적는 것 |
+| --- | --- |
+| `id` | 영어 소문자와 붙임표. 한 번 정하면 바꾸지 않는다(사람들이 별표를 해 둔 열쇠다) |
+| `kind` | `credits` `compute` `software` `grant` `fellowship` `award` `competition` `travel` `early-career` `school` `service` |
+| `gives`, `worth` | 받는 것을 한 줄로. `worth`는 한 사람이나 한 팀이 받을 수 있는 가장 큰 값을 `USD 50000`처럼. 기간이 적혀 있으면 모두 더하고 없으면 1년치. 대회는 1등 상금. 전체 예산만 나와 있으면 비운다 |
+| `who`, `who_note` | `undergrad` `masters` `phd` `postdoc` `faculty` `lab` `anyone`과 자세한 조건 |
+| `korea` | 한국에서 낼 수 있나: `yes` `no` `unclear` |
+| `submitter` | 누가 내나: `self` `advisor` `department` `institution` `other` |
+| `status` | `open` `rolling`(상시) `upcoming`(공고 전) `closed-recurs`(다음 회차 있음) `paused` `ended` `unknown` |
+| `deadline`, `deadline_kind` | 공고에 적힌 마감만. 시각과 시간대를 알면 `2026-12-20T23:59:00-12:00`. 어디서 봤는지는 `official`이나 `list`(다른 목록) |
+| `typical_months`, `last_cycle`, `cadence` | 지난 회차로 미룬 마감 달과 근거. `yearly` `twice-yearly` `quarterly` `monthly` `biennial` `rolling` `once` `unknown` |
+| `effort` | `low` 양식 한 장, `medium` 글 1~3쪽, `high` 제안서나 결과물 |
+| `source`, `checked`, `recheck` | `official` `list` `secondary` `search-only`, 확인한 날, 마감을 다시 봐야 하는지 |
+| `grade` | AI 연구실에서의 쓸모. `a` 먼저 볼 것, `b` 볼 만한 것, 나머지는 빈칸 |
+| `topic`, `domestic` | AI safety·거버넌스면 `safety`. 주는 곳이 국내 기관이면 `true` |
+| `refs` | 다른 목록의 같은 항목. 스크립트가 채운다 |

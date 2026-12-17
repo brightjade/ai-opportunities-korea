@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+site/index.html
+queue.md
+update.log

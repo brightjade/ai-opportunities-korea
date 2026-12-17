@@ -1,0 +1,11 @@
+data/ 아래의 파일은 Creative Commons Attribution 4.0 International (CC BY 4.0)로 공개한다.
+https://creativecommons.org/licenses/by/4.0/
+
+다음 목록에서 가져온 항목이 들어 있다. 어느 항목인지는 programs.jsonl의 refs에 있다.
+
+- aisafety: AISafety.com Data API, CC BY 4.0, https://www.aisafety.com/developers (한국어로 옮기고 줄임)
+- arf: AI Research Funding, CC0, https://airesearchfunding.org/
+- grants: Awesome Grants, CC0, https://github.com/yueyueL/awesome-grants
+- mlss: Awesome MLSS, MIT, https://github.com/awesome-mlss/awesome-mlss
+
+vitercik(https://vitercik.github.io/awards/)은 상의 이름과 주소를 찾는 데만 썼다.

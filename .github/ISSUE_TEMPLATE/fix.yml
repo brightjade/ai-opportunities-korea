@@ -1,0 +1,15 @@
+name: 틀린 것 알리기
+description: 마감, 자격, 링크가 틀렸으면 알려 주세요
+title: "[고침] "
+labels: [고침]
+body:
+  - type: input
+    id: id
+    attributes: {label: 항목 id, description: "페이지에서 눌러 왔으면 채워져 있습니다"}
+  - type: textarea
+    id: what
+    attributes: {label: 무엇이 틀렸나요}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: 맞는 내용이 적힌 주소}
