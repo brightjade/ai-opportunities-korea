@@ -1173,6 +1173,7 @@
 "asian-deans-forum-rising-stars": {
 "http": 200,
 "link": "https://risingstarsasia.org/guidelines.php",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1208,6 +1209,7 @@
 "asterisk-ai-development-essay": {
 "http": 200,
 "link": "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1740,6 +1742,7 @@
 "cce-cyber-attack-defense-contest": {
 "http": 200,
 "link": "https://www.theteams.kr/activities/page/340509/lc",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1811,6 +1814,7 @@
 "chen-science-prize": {
 "http": 200,
 "link": "https://chen.secure-platform.com/a/solicitations/198/home",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -2100,9 +2104,9 @@
 "signals": []
 },
 "coefficient-giving-tais": {
-"http": 200,
+"http": -1,
 "link": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
-"reach": "ok",
+"reach": "robots",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -2278,6 +2282,7 @@
 "cover-dissertation-award": {
 "http": 200,
 "link": "https://www.itsoc.org/honors/cover-award",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2298,7 +2303,6 @@
 "cra-early-career-awards": {
 "http": 200,
 "link": "https://cra.org/crn/2026/11/nominations-open-for-2027-cra-early-career-awards/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2307,16 +2311,16 @@
 ]
 },
 "cra-trustworthy-ai-fellowship": {
-"http": -1,
+"http": 200,
 "link": "https://cra.jotform.com/260906639895171",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
 "cra-wp-grad-cohort": {
-"http": 403,
+"http": 200,
 "link": "https://cra.org/cra-wp/grad-cohort-for-women/",
-"reach": "blocked",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -3496,7 +3500,12 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"closed"
+"02-02",
+"03-03",
+"06-04",
+"09-02",
+"11-03",
+"12-04"
 ]
 },
 "global-challenges-project": {
@@ -3511,6 +3520,7 @@
 "global-undergraduate-awards": {
 "http": 200,
 "link": "https://undergraduateawards.com/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5681,6 +5691,7 @@
 "kar-robot-dispatch": {
 "http": 200,
 "link": "https://www.korearobot.or.kr/information/notice_view.htm?idx=30814",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -5692,10 +5703,10 @@
 "seen": "2026-12-17",
 "signals": [
 "11-25",
-"2026-12-20",
-"2026-12-30",
+"2026-12-24",
+"2026-12-28",
 "2026-12-31",
-"2027-01-04"
+"2027-01-19"
 ]
 },
 "kast-rising-scientist": {
@@ -6011,6 +6022,7 @@
 "korea-aisi-cooperation": {
 "http": 200,
 "link": "https://www.aisi.re.kr",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7141,6 +7153,7 @@
 "msit-ai-digital-paper": {
 "http": 200,
 "link": "https://www.theteams.kr/activities/page/327842/lc",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -7880,9 +7893,9 @@
 "signals": []
 },
 "optimization-grand-challenge": {
-"http": 200,
+"http": 403,
 "link": "https://optichallenge.com/",
-"reach": "empty",
+"reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -8139,6 +8152,7 @@
 "planet-education-research": {
 "http": 200,
 "link": "https://support.planet.com/hc/en-us/articles/360016570538",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -9080,6 +9094,7 @@
 "school-cn3ss": {
 "http": 200,
 "link": "https://www.ulster.ac.uk/conference/isrc-cn3-summer-school",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -9503,6 +9518,7 @@
 "school-viamadrid": {
 "http": 200,
 "link": "https://viamadrid.csic.es/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -9585,9 +9601,9 @@
 "signals": []
 },
 "sema-savings": {
-"http": -1,
+"http": 200,
 "link": "https://www.sema.or.kr/sema/main/contents.do?menuNo=200464",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -10644,6 +10660,7 @@
 "tri-university-research-program": {
 "http": 200,
 "link": "https://www.tri.global/news/advancing-collaborative-research-introducing-urp-30",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
