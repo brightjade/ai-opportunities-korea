@@ -11,7 +11,7 @@
 ## 1. 바뀐 것 찾기: `python3 -m opps update`
 
 - **roll**: 마감이 지난 것을 다음 회차로 넘긴다.
-- **sync**: 다른 목록 다섯 곳과 국내 공고판 세 곳을 읽는다(`opps/sources.py`). 우리에게 없는 마감은 채우고 `마감 재확인`을 붙인다. 서로 다른 마감은 알리기만 한다. 처음 보는 것은 `data/leads.jsonl`에 후보로 올린다.
+- **sync**: 다른 목록 다섯 곳과 국내 공고판 다섯 곳을 읽는다(`opps/sources.py`). 우리에게 없는 마감은 채우고 `마감 재확인`을 붙인다. 서로 다른 마감은 알리기만 한다. 처음 보는 것은 `data/leads.jsonl`에 후보로 올린다.
 - **watch**: 프로그램 페이지를 모두 열어 마감 날짜와 "접수 중" 같은 문구가 달라졌는지 본다. 그 밖의 변화는 무시한다.
 
 찾은 것은 `state/queue.json`에 쌓이고 GitHub에서는 `queue` 이슈 하나에 적힌다. 한 번 알린 것은 다시 알리지 않는다.
@@ -32,13 +32,22 @@ robots.txt가 막은 곳(한국연구재단, IITP 등)은 열지 않는다. 그�
 
 ## 3. 넓게 찾기
 
-다른 목록이 안 다루는 곳만 검색한다: 국내 재단·기업 장학금, 상, 학회 여비, 심사 역할.
+**먼저 학회 누리집을 훑는다(토큰이 들지 않는다).** 여비와 자원봉사는 회차마다 주소가 바뀌어 1단계가 못 잡는다.
+
+```sh
+python3 -m opps venues vision      # 분야 하나. 안 적으면 data/venues.txt의 학회를 모두 본다
+python3 -m opps venues https://2027.example.org/
+```
+
+올해와 다음 해 누리집에서 여비·자원봉사·박사 컨소시엄·학생 대회 안내를 찾아 마감과 함께 보여 준다. 새 학회는 `data/venues.txt`에 한 줄 더한다.
+
+그다음 다른 목록이 안 다루는 곳만 검색한다: 국내 재단·기업 장학금, 상, 심사 역할.
 
 1. 아래 검색어를 그해로 바꿔 한 번씩 검색한다. 더 늘리지 않는다.
    - `2027 이공계 대학원생 장학재단 선발 공고`, `2027 AI 펠로우십 국내 대학원생 모집`, `2027 박사후연구원 지원사업 공고`, `2027 AI 논문 공모전 상금 대학원`
    - `2027 기업 AI 연구 장학생 석박사 모집`, `대학 연구자 GPU API 크레딧 지원 공고 2027`
    - `2027 AI PhD fellowship Asia eligible applications open`, `2027 rising stars AI workshop applications`, `2027 doctoral dissertation award machine learning nominations`
-   - `NeurIPS ICML ICLR ACL 2027 financial aid volunteer application`, `2027 academic research credits LLM API program universities`, `new AI research grants 2027 call for proposals worldwide`
+   - `2027 academic research credits LLM API program universities`, `new AI research grants 2027 call for proposals worldwide`
 2. 나온 것의 이름과 주소만 `{"name": ..., "url": ...}`로 적어 `python3 -m opps lead <파일.jsonl>`에 넣는다. 이미 있는 것은 저절로 걸러진다.
 3. 남은 후보만 2단계처럼 처리한다.
 

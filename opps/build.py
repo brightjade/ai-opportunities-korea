@@ -6,7 +6,7 @@ import os
 from . import data, sources
 
 FIELDS = ("id", "name", "org", "kind", "gives", "who", "who_note", "korea", "submitter", "status", "deadline", "deadline_kind",
-          "typical_months", "last_cycle", "note", "link", "source", "recheck", "checked", "effort", "grade", "topic", "domestic")
+          "typical_months", "last_cycle", "note", "link", "source", "recheck", "checked", "effort", "grade", "fields", "domestic")
 
 
 def public(r):

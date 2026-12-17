@@ -6,6 +6,18 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"3dv-dissertation-award-2027": {
+"http": 200,
+"link": "https://3dvconf.github.io/2027/call-for-dissertation-award",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-06",
+"2026-12-31",
+"2027-01-20",
+"2027-02-15"
+]
+},
 "aaac-dissertation-award": {
 "http": 200,
 "link": "https://groups.google.com/g/ml-news/c/eGi0Sf1OFhE",
@@ -95,6 +107,13 @@
 "abci-japan": {
 "http": 200,
 "link": "https://abci.ai/en/how_to_use/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"accv-student-travel-grant": {
+"http": 200,
+"link": "https://accv2026.org/student-travel-grant/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -219,6 +238,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"acm-ieee-george-michael-hpc-fellowship": {
+"http": 200,
+"link": "https://www.computer.org/volunteering/awards/michael",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "acm-senior-member": {
 "http": 403,
 "link": "https://awards.acm.org/senior-members/nominations",
@@ -239,6 +265,13 @@
 "2027-03-18",
 "closed"
 ]
+},
+"acm-src-conferences": {
+"http": 200,
+"link": "https://sigops.org/s/conferences/sosp/2026/src.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "acm-w-conference-scholarship": {
 "http": 200,
@@ -268,6 +301,20 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"acpc-codetree": {
+"http": 200,
+"link": "https://acpc2026.codetree.ai",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"acsac-conferenceships": {
+"http": -1,
+"link": "https://acsac.org/2026/submissions/conferenceships",
+"reach": "robots",
+"seen": "2026-12-17",
+"signals": []
+},
 "acx-grants": {
 "http": 200,
 "link": "https://www.astralcodexten.com/p/acx-grants-results-2025",
@@ -294,6 +341,17 @@
 "04-20",
 "07-24",
 "07-31"
+]
+},
+"aes-educational-foundation-grants": {
+"http": 200,
+"link": "https://aeseducationalfoundation.org/grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-15",
+"05-15",
+"open"
 ]
 },
 "affine-seminar": {
@@ -336,10 +394,26 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"agibot-world-challenge": {
+"http": 200,
+"link": "https://www.agibot.com/article/231/detail/42.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "ai-champion-contest": {
 "http": 200,
 "link": "https://files-scs.pstatic.net/2026/04/06/jDx6hFUTBf/%EC%A0%84%EA%B5%AD%EB%AF%BC%20AI%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C.pdf",
 "reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"ai-city-challenge": {
+"http": 200,
+"link": "https://zhengthomastang.github.io/posts/2026/04/blog-post-1/",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -426,6 +500,33 @@
 "2026-12-18"
 ]
 },
+"ai-hdl": {
+"http": 200,
+"link": "https://csm.arizona.edu/AIHDL",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-14",
+"01-28",
+"04-01",
+"04-08",
+"04-15",
+"04-22",
+"09-01",
+"11-12",
+"12-17",
+"2026-12-18"
+]
+},
+"ai-pilot-top-gun": {
+"http": 200,
+"link": "http://aipilot2026.kau.ac.kr/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
 "ai-rookie-contest": {
 "http": 200,
 "link": "https://files-scs.pstatic.net/2026/04/06/jDx6hFUTBf/%EC%A0%84%EA%B5%AD%EB%AF%BC%20AI%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C.pdf",
@@ -473,6 +574,13 @@
 "http": -1,
 "link": "https://aiassociation.kr/board/board.asp?b_code=269&Action=content&GotoPage=1&B_CATE=BBS2",
 "reach": "robots",
+"seen": "2026-12-17",
+"signals": []
+},
+"ai-sw-maestro": {
+"http": 200,
+"link": "https://www.swmaestro.ai",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -680,6 +788,13 @@
 "closed"
 ]
 },
+"altera-university-program": {
+"http": 200,
+"link": "https://www.altera.com/university",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "amazon-ai-infosec-rfp": {
 "http": 200,
 "link": "https://www.amazon.science/research-awards/call-for-proposals/ai-for-information-security-call-for-proposals-fall-2026",
@@ -716,6 +831,15 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"amazon-robotics-cfp": {
+"http": 200,
+"link": "https://www.amazon.science/research-awards/robotics-call-for-proposals-spring-2026",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-25"
+]
 },
 "amd-ai-developer-program": {
 "http": 200,
@@ -754,12 +878,28 @@
 "2027-03-14"
 ]
 },
+"amd-university-program-donation": {
+"http": 200,
+"link": "https://www.amd.com/en/corporate/university-program/donation-program.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "amia-shortliffe-dissertation-award": {
 "http": 403,
 "link": "https://amia.org/about-amia/amia-awards/signature-awards/edward-h-shortliffe-doctoral-dissertation-award/nominations",
 "reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
+},
+"anduril-ai-grand-prix": {
+"http": 200,
+"link": "https://theaigrandprix.com",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
 },
 "anthropic-ai-for-science": {
 "http": 200,
@@ -861,6 +1001,15 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"apricot-fellowship": {
+"http": 200,
+"link": "https://blog.apnic.net/2026/09/28/apply-now-for-an-apricot-2027-fellowship/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "arbox": {
 "http": 200,
 "link": "https://oaisi.org/arbox/",
@@ -912,12 +1061,37 @@
 "rolling"
 ]
 },
+"aria-research-kit": {
+"http": 200,
+"link": "https://www.projectaria.com/research-kit/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "aria-scaling-trust": {
 "http": 200,
 "link": "https://aria.org.uk/media/013loxe3/scaling-trust-solicitation_rolling-applications.pdf",
 "reach": "empty",
 "seen": "2026-12-17",
 "signals": []
+},
+"arm-academic-access": {
+"http": 200,
+"link": "https://www.arm.com/resources/research/enablement/academic-access",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"aro-travel-awards": {
+"http": 200,
+"link": "https://aro.org/awards/travel-awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-05"
+]
 },
 "arr-ac-reviewer": {
 "http": 200,
@@ -928,6 +1102,57 @@
 "01-06",
 "2026-12-28"
 ]
+},
+"asa-hunt-postdoc-fellowship": {
+"http": 200,
+"link": "https://acousticalsociety.org/wp-content/uploads/2026/07/hunt-fellowship-2027.pdf",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"asa-stetson-scholarship": {
+"http": 200,
+"link": "https://acousticalsociety.org/wp-content/uploads/2026/01/Stetson2026.pdf",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"asc-student-supercomputer-challenge": {
+"http": 200,
+"link": "https://internshala.com/competitions/asc-student-supercomputer-challenge/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-10",
+"2027-02-28",
+"2027-05-19"
+]
+},
+"ase-doctoral-symposium": {
+"http": 200,
+"link": "https://conf.researchr.org/track/ase-2026/ase-2026-doctoral-symposium",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ase-travel-support": {
+"http": 200,
+"link": "https://conf.researchr.org/attending/ase-2026/Travel-Support",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-22",
+"08-03",
+"12-05",
+"closed"
+]
+},
+"ase-volunteers": {
+"http": 200,
+"link": "https://conf.researchr.org/track/ase-2026/ase-2026-student-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "asi-takeoff-facilitation": {
 "http": 200,
@@ -948,11 +1173,26 @@
 "asian-deans-forum-rising-stars": {
 "http": 200,
 "link": "https://risingstarsasia.org/guidelines.php",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
 "closed"
+]
+},
+"ask-ai-co-scientist-2027": {
+"http": 200,
+"link": "https://www.digitaltoday.co.kr/en/view/138037/msit-seeks-teams-for-ask-2027-ai-challenge-to-tackle-scientific-problems",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"asplos-student-travel-grant": {
+"http": 200,
+"link": "https://www.asplos-conference.org/?p=8539",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-21"
 ]
 },
 "astera-residency": {
@@ -968,7 +1208,6 @@
 "asterisk-ai-development-essay": {
 "http": 200,
 "link": "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -989,12 +1228,46 @@
 "open"
 ]
 },
+"atc-student-grant": {
+"http": 200,
+"link": "https://atc.sigops.org/2026/grant.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"atec-challenge": {
+"http": 200,
+"link": "https://ri.cuhk.edu.hk/en/news-and-events/events/Toward%20Real-World%20Embodied%20Intelligence%20%E2%80%94%20ATEC2026%20Online%20Qualifier%20Open%20for%20Registration",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-01",
+"05-01",
+"open"
+]
+},
 "athena-mentorship": {
 "http": 200,
 "link": "https://researchathena.org/",
 "reach": "empty",
 "seen": "2026-12-17",
 "signals": []
+},
+"atpesc": {
+"http": 403,
+"link": "https://www.alcf.anl.gov/news/applications-now-open-2026-argonne-training-program-extreme-scale-computing",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"audeering-academic-award": {
+"http": 200,
+"link": "https://www.audeering.com/academic-award-2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
 },
 "authors-alliance-ai-grants": {
 "http": 200,
@@ -1067,6 +1340,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"baram-wind-forecast": {
+"http": 202,
+"link": "https://dacon.io/competitions/official/236727/overview/description",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "baseten-labs-fellowship": {
 "http": 200,
 "link": "https://labs.baseten.co/",
@@ -1088,6 +1368,15 @@
 "2026-12-21",
 "2026-12-23",
 "closed"
+]
+},
+"behavior-challenge": {
+"http": 200,
+"link": "https://behavior.stanford.edu/challenge",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-09"
 ]
 },
 "beijing-ai-safety-residency": {
@@ -1123,6 +1412,20 @@
 "bk21-phase5": {
 "http": 200,
 "link": "https://supple.kr/news/cmxmqi8i87jsxvrxhxuc4hrw0",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"blackbox-accident-challenge": {
+"http": 202,
+"link": "https://dacon.io/competitions/official/236753/overview/description",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"blizzard-challenge-2027": {
+"http": 200,
+"link": "https://nilc-nlp.github.io/ssw-2027/index.html",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1201,6 +1504,37 @@
 "2027-09-17"
 ]
 },
+"bmvc-doctoral-consortium": {
+"http": 200,
+"link": "https://bmvc2026.bmva.org/calls/doctoral-consortium/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"bmvc-registration-accessibility-grants": {
+"http": 200,
+"link": "https://bmvc2026.bmva.org/attending/registration-accessibility-grants/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"bob-next-security-leader": {
+"http": 200,
+"link": "https://www.kisa.or.kr/405/form?postSeq=748",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"bop-challenge": {
+"http": 200,
+"link": "https://bop.felk.cvut.cz/challenges/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-11",
+"10-19"
+]
+},
 "boulder-school-2027": {
 "http": 200,
 "link": "https://www.colorado.edu/conference/bss/2027/boulder-school-2027",
@@ -1250,7 +1584,6 @@
 "bytedance-scholarship": {
 "http": 200,
 "link": "https://scholarship.bytedance.com/en",
-"missed": 3,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1284,6 +1617,16 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"cain-doctoral-symposium": {
+"http": 200,
+"link": "https://conf.researchr.org/track/cain-2027/cain-2027-doctoral-symposium",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-11",
+"2027-01-29"
+]
 },
 "cais-ai-society-fellowship": {
 "http": 200,
@@ -1350,6 +1693,15 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"case-volunteers": {
+"http": 200,
+"link": "https://2026.ieeecase.org/call-for-student-volunteers/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-30"
+]
+},
 "casir-fund": {
 "http": 200,
 "link": "https://casir.org/",
@@ -1357,9 +1709,54 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"caspar-bowden-pet-award": {
+"http": 200,
+"link": "https://www.petsymposium.org/award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"cass-pre-doctoral-grants": {
+"http": 200,
+"link": "https://ieee-cas.org/award/student-awards/ieee-cass-pre-doctoral-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"cass-student-travel-grants": {
+"http": 200,
+"link": "https://ieee-cas.org/award/student-awards/ieee-circuits-and-systems-flagship-society-student-travel-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "cbai-fellowship": {
 "http": 200,
 "link": "https://www.cbai.ai/ais-research-fellowship",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"cce-cyber-attack-defense-contest": {
+"http": 200,
+"link": "https://www.theteams.kr/activities/page/340509/lc",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-24",
+"08-13"
+]
+},
+"ccgrid-student-travel-grant": {
+"http": 200,
+"link": "https://www.westernsydney.edu.au/ccgrid2026/attendees/travel-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ccs-young-scholars": {
+"http": 200,
+"link": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-young-scholars-development-program.html",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1373,12 +1770,36 @@
 "2027-03-21"
 ]
 },
+"cgo-student-travel-grant": {
+"http": 200,
+"link": "https://2026.cgo.org/track/cgo-2026-travel-support",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-05"
+]
+},
 "chai-internship": {
 "http": 200,
 "link": "https://humancompatible.ai/jobs/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"chase-decs": {
+"http": 200,
+"link": "https://conf.researchr.org/track/chase-2027/chase-2027-decs-papers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-07",
+"2027-01-28",
+"2027-02-04",
+"2027-03-11",
+"2027-04-01",
+"2027-04-08",
+"2027-04-27"
+]
 },
 "chatgpt-for-academic-researchers": {
 "http": 200,
@@ -1390,7 +1811,6 @@
 "chen-science-prize": {
 "http": 200,
 "link": "https://chen.secure-platform.com/a/solicitations/198/home",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1421,6 +1841,27 @@
 "rolling"
 ]
 },
+"chi-student-mentoring": {
+"http": 200,
+"link": "https://chi2027.acm.org/authors/student-mentoring-program-building-a-research-cohort-for-students/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"chime-10": {
+"http": 200,
+"link": "https://www.chimechallenge.org/challenges/chime10/index",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"christian-benoit-award": {
+"http": 200,
+"link": "https://avisa.loria.fr/AppelCBAward11.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "cifar-ai-frontiers-school": {
 "http": 200,
 "link": "https://cifar.ca/next-generation/cifar-ai-frontiers-school/",
@@ -1443,6 +1884,15 @@
 "signals": [
 "03-23",
 "closed"
+]
+},
+"cikm-phd-symposium": {
+"http": 200,
+"link": "https://cikm2026.diag.uniroma1.it/phd-symposium/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-22"
 ]
 },
 "cis-mpg-internship": {
@@ -1476,6 +1926,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"cj-future-tech-challenge": {
+"http": 0,
+"link": "https://teschallenge.cjlogistics.com/",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "claude-campus-programs": {
 "http": 200,
 "link": "https://claude.com/programs/campus",
@@ -1505,6 +1962,13 @@
 "clearml-community": {
 "http": 200,
 "link": "https://clear.ml/pricing",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"clef-labs": {
+"http": 200,
+"link": "https://clef2026.clef-initiative.eu/labs/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1636,9 +2100,9 @@
 "signals": []
 },
 "coefficient-giving-tais": {
-"http": -1,
+"http": 200,
 "link": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -1757,6 +2221,22 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"corl-early-career-keynote": {
+"http": 200,
+"link": "https://2026.corl.org/contributions/call-for-early-career-keynotes",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-30"
+]
+},
+"corl-travel-support": {
+"http": 200,
+"link": "https://www.corl.org/attending/inclusion-at-corl",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "corrigibility-research-fund": {
 "http": 200,
 "link": "https://corrigibilityresearch.org/fund/",
@@ -1798,7 +2278,6 @@
 "cover-dissertation-award": {
 "http": 200,
 "link": "https://www.itsoc.org/honors/cover-award",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1819,6 +2298,7 @@
 "cra-early-career-awards": {
 "http": 200,
 "link": "https://cra.org/crn/2026/11/nominations-open-for-2027-cra-early-career-awards/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1827,9 +2307,16 @@
 ]
 },
 "cra-trustworthy-ai-fellowship": {
-"http": 200,
+"http": -1,
 "link": "https://cra.jotform.com/260906639895171",
-"reach": "ok",
+"reach": "robots",
+"seen": "2026-12-17",
+"signals": []
+},
+"cra-wp-grad-cohort": {
+"http": 403,
+"link": "https://cra.org/cra-wp/grad-cohort-for-women/",
+"reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -1841,6 +2328,15 @@
 "signals": [
 "10-10",
 "10-11"
+]
+},
+"cscw-volunteers": {
+"http": 200,
+"link": "https://cscw.acm.org/2026/sv.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
 ]
 },
 "cube-ai-drug-design": {
@@ -1883,7 +2379,6 @@
 "daad-ainet": {
 "http": 200,
 "link": "https://www.daad.de/en/the-daad/postdocnet/details-and-application/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1891,7 +2386,6 @@
 "daad-heilbronn-ai-fellowship": {
 "http": 200,
 "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57883183",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1901,7 +2395,6 @@
 "daad-korea": {
 "http": 200,
 "link": "https://www.daad-korea.org",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1913,10 +2406,32 @@
 "daad-research-grants": {
 "http": 200,
 "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742121",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"dac-phd-forum": {
+"http": 200,
+"link": "https://dac.com/2027/phd-forum",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-04-17",
+"2027-05-22"
+]
+},
+"dac-young-fellows": {
+"http": 200,
+"link": "https://dac.com/2027/dac-young-fellows",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-12",
+"2027-07-10",
+"2027-07-11",
+"2027-07-14",
+"open"
+]
 },
 "dagstuhl-lzi-junior": {
 "http": 200,
@@ -1951,6 +2466,52 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"databricks-university-alliance": {
+"http": 200,
+"link": "https://www.databricks.com/en/university",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"date-phd-forum": {
+"http": 200,
+"link": "https://www.date-conference.com/DATE2026-PhD-Forum-Call-for-Papers.pdf",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"date-young-people-programme": {
+"http": 200,
+"link": "https://www.date-conference.com/ypp/student-registration-sponsorship",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-03-22",
+"2027-03-24"
+]
+},
+"dcase-2027-challenge": {
+"http": 200,
+"link": "https://dcase.community/articles/call-for-task-proposals-for-dcase2027",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-05",
+"2027-01-15",
+"2027-01-25",
+"2027-04-01",
+"2027-06-01",
+"2027-06-15",
+"2027-06-30"
+]
+},
+"dcase-steering-group-call": {
+"http": 200,
+"link": "https://dcase.community/articles/call-for-expressions-of-interest-in-joining-the-dcase-steering-group-in-2027",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "de-shaw-fellowships": {
 "http": 200,
 "link": "https://www.deshaw.com/careers/doctoral-and-postdoctoral-fellowships",
@@ -1978,6 +2539,23 @@
 "seen": "2026-12-17",
 "signals": [
 "closed"
+]
+},
+"deepvoice-detection-challenge": {
+"http": 202,
+"link": "https://dacon.io/competitions/official/236749/overview/description",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"deepx-npu-challenge": {
+"http": 200,
+"link": "https://challenge.deepx.ai/2027/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-28",
+"2027-01-08"
 ]
 },
 "dfg-nrf-joint-projects": {
@@ -2031,6 +2609,17 @@
 "seen": "2026-12-17",
 "signals": [
 "open"
+]
+},
+"doosan-yonkang-scholarship": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/25769",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-14",
+"11-13",
+"2027-02-22"
 ]
 },
 "drivendata-competitions": {
@@ -2108,6 +2697,32 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"eapls-dissertation-award": {
+"http": 200,
+"link": "https://eapls.org/eapls/best-phd-dissertation-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"eatcs-dissertation-award": {
+"http": 200,
+"link": "https://www.eatcs.org/index.php/dissertation-award",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-02-28"
+]
+},
+"eccv-dei-travel-support": {
+"http": 200,
+"link": "https://eccv.ecva.net/Conferences/2026/DEI",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-05",
+"closed"
+]
+},
 "eccv-iccv-dc": {
 "http": 200,
 "link": "https://eccv2024.ecva.net/Conferences/2026/CallForDoctoralConsortium",
@@ -2115,9 +2730,44 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"eccv-speed-mentoring": {
+"http": 200,
+"link": "https://eccv.ecva.net/Conferences/2026/CallForSpeedMentoring",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ecir-student-support": {
+"http": 200,
+"link": "https://ecir2026.dryfta.com/student-support-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "ecva-phd-award": {
 "http": 200,
 "link": "https://www.ecva.net/awards.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"eda-vendor-university-programs": {
+"http": 200,
+"link": "https://www.synopsys.com/community/university-program.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"edaa-dissertation-award": {
+"http": 200,
+"link": "https://www.date-conference.com/edaa-outstanding-dissertations-award-2027",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"edbt-student-awards": {
+"http": 200,
+"link": "https://cyprusconferences.org/?p=5379",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -2162,6 +2812,13 @@
 "06-03",
 "07-15"
 ]
+},
+"elevenlabs-for-students": {
+"http": 200,
+"link": "https://elevenlabs.io/blog/introducing-elevenlabs-for-students",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "ellis-mobility": {
 "http": 200,
@@ -2231,6 +2888,13 @@
 "open"
 ]
 },
+"epic-megagrants": {
+"http": 403,
+"link": "https://www.unrealengine.com/en-US/megagrants",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "era-ai-fellowship": {
 "http": 200,
 "link": "https://erafellowship.org/",
@@ -2240,6 +2904,27 @@
 "closed"
 ]
 },
+"esa-network-of-resources": {
+"http": 200,
+"link": "https://eo4society.esa.int/network-of-resources/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"esa-philab-geoai-challenges": {
+"http": 200,
+"link": "https://platform-challenges.philab.esa.int/geoai",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"esmrmb-early-career-fellowship": {
+"http": 200,
+"link": "https://www.esmrmb.org/membership/early_career_fellowship_programme/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "esslli-2027": {
 "http": 200,
 "link": "https://digits.ut.ee/esslli-2027/",
@@ -2248,6 +2933,34 @@
 "signals": [
 "08-02",
 "12-10"
+]
+},
+"esweek-student-travel-grants": {
+"http": 200,
+"link": "https://esweek.org/student-travel-grants/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"etaps-dissertation-award": {
+"http": 200,
+"link": "https://etaps.org/awards/doctoral-dissertation/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-31",
+"2027-01-13"
+]
+},
+"eth-robotics-student-fellowship": {
+"http": 200,
+"link": "https://robotx.ethz.ch/education/robotics-student-fellowship.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-14",
+"2027-02-27",
+"2027-08-27"
 ]
 },
 "eth-ssrf": {
@@ -2275,9 +2988,63 @@
 "closed"
 ]
 },
+"etri-human-understanding": {
+"http": 202,
+"link": "https://dacon.io/competitions/official/236690/overview/description",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "eu-ai-scientific-panel": {
 "http": 200,
 "link": "https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"eurasip-best-phd-award": {
+"http": 200,
+"link": "https://eurasip.org/best-phd-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"eurasip-early-career-award": {
+"http": 200,
+"link": "https://eurasip.org/society-awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-31"
+]
+},
+"eurasip-student-travel-grants": {
+"http": 200,
+"link": "https://eurasip.org/student-travel-grants/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"eurographics-doctoral-consortium": {
+"http": 200,
+"link": "https://eg2026.github.io/doctoral_consortium",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"eurographics-phd-award-2027": {
+"http": 200,
+"link": "https://www.eg.org/wp/eurographics-awards-programme/phd-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-13",
+"open"
+]
+},
+"eurographics-young-researcher-award": {
+"http": 200,
+"link": "https://www.eg.org/wp/eurographics-awards-programme/the-young-researcher-award/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -2291,6 +3058,13 @@
 "open"
 ]
 },
+"eurosys-doctoral-workshop": {
+"http": 200,
+"link": "https://eurodw.github.io/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "eurovis-phd-award": {
 "http": 200,
 "link": "https://www.eg.org/wp/eurographics-awards-programme/eurovis-phd-award/",
@@ -2299,6 +3073,19 @@
 "signals": [
 "2026-12-31",
 "2027-01-31"
+]
+},
+"eusipco-2027-3mt": {
+"http": 200,
+"link": "https://eusipco2027.de/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-02-06",
+"2027-03-01",
+"2027-04-30",
+"2027-06-02",
+"2027-07-03"
 ]
 },
 "evaluation-auditor-programme": {
@@ -2327,6 +3114,16 @@
 "facct-financial-support": {
 "http": 200,
 "link": "https://facctconference.org/2026/scholarships.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed",
+"rolling"
+]
+},
+"facct-volunteers": {
+"http": 200,
+"link": "https://facctconference.org/2026/cfv.html",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2378,6 +3175,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"fathomnetclef-lifeclef": {
+"http": 200,
+"link": "https://www.imageclef.org/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "fig-fellowship": {
 "http": 200,
 "link": "https://futureimpact.group/",
@@ -2400,6 +3204,15 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"fire-shared-tasks": {
+"http": 200,
+"link": "https://easychair.org/cfp/FIRE2026",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-17"
+]
 },
 "firecrawl-student-program": {
 "http": 200,
@@ -2508,6 +3321,25 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"fse-doctoral-symposium": {
+"http": 200,
+"link": "https://conf.researchr.org/track/fse-2027/fse-2027-doctoral-symposium",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-12",
+"2027-02-11",
+"2027-03-11",
+"2027-04-12"
+]
+},
+"fse-volunteers": {
+"http": 200,
+"link": "https://conf.researchr.org/track/fse-2026/fse-2026-student-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "fulbright-graduate-korea": {
 "http": 200,
 "link": "https://www.fulbright.or.kr/grant/graduatestem/",
@@ -2580,10 +3412,13 @@
 },
 "genai-redteam-challenge-kr": {
 "http": 200,
-"link": "https://www.etnews.com/20240411000283?m=1",
+"link": "https://selectstar.ai/redteamchallenge/",
 "reach": "ok",
 "seen": "2026-12-17",
-"signals": []
+"signals": [
+"2026-12-22",
+"2026-12-23"
+]
 },
 "genai-school-cordoba-2027": {
 "http": 200,
@@ -2624,6 +3459,13 @@
 "11-25"
 ]
 },
+"giralt-phd-award": {
+"http": 0,
+"link": "https://eu-robotics.net/call-for-2027-georges-giralt-phd-award/",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "github-education-student": {
 "http": 200,
 "link": "https://education.github.com/pack",
@@ -2654,12 +3496,7 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"02-02",
-"03-03",
-"06-04",
-"09-02",
-"11-03",
-"12-04"
+"closed"
 ]
 },
 "global-challenges-project": {
@@ -2674,7 +3511,6 @@
 "global-undergraduate-awards": {
 "http": 200,
 "link": "https://undergraduateawards.com/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2721,6 +3557,15 @@
 "2026-12-31"
 ]
 },
+"google-ai-privacy-safety-security-award": {
+"http": 200,
+"link": "https://research.google/programs-and-events/ai-for-privacy-safety-and-security/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
 "google-ai-vrp": {
 "http": 200,
 "link": "https://bughunters.google.com/about/rules/google-friends/ai-vulnerability-reward-program-rules",
@@ -2752,6 +3597,13 @@
 "google-developer-experts": {
 "http": 200,
 "link": "https://developers.google.com/community/experts/faq",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"google-earth-engine-noncommercial-tiers": {
+"http": 200,
+"link": "https://developers.google.com/earth-engine/guides/noncommercial_tiers",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -2816,6 +3668,13 @@
 "rolling"
 ]
 },
+"gpumode-kernel-competitions": {
+"http": 200,
+"link": "https://www.amd.com/en/developer/resources/technical-articles/2026/new-gpumode-virtual-hackathon--e2e-model-speedrun.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "grantmaking-ai": {
 "http": 200,
 "link": "https://grantmaking.ai/",
@@ -2853,10 +3712,39 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"grss-data-fusion-contest": {
+"http": 200,
+"link": "https://www.grss-ieee.org/community/technical-committees/2026-ieee-grss-data-fusion-contest/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-04",
+"04-06",
+"04-13",
+"04-20",
+"04-28",
+"08-09"
+]
+},
+"grss-igarss-travel-support": {
+"http": 200,
+"link": "https://www.grss-ieee.org/event/2027-ieee-international-geoscience-and-remote-sensing-symposium/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"grss-student-grand-challenge": {
+"http": 200,
+"link": "https://www.grss-ieee.org/groups-initiatives/call-for-proposals-6th-ieee-grss-student-grand-challenge-sgc/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-15"
+]
+},
 "gsoc-2027": {
 "http": 200,
 "link": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2913,6 +3801,27 @@
 "rolling"
 ]
 },
+"hanyang-uiuc-ai-chip": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24672",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"hd-construction-challenge": {
+"http": 0,
+"link": "http://www.hd-ce-futurechallenge.co.kr",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"hecto-hai-challenge": {
+"http": 200,
+"link": "https://daker.ai/public/hackathons/2026-hai-hecto-ai-challenge",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
 "heidelberg-laureate-forum-2027": {
 "http": 200,
 "link": "https://www.heidelberg-laureate-forum.org/faq",
@@ -2929,7 +3838,6 @@
 "helmholtz-visiting-researcher": {
 "http": 200,
 "link": "https://www.research-in-germany.org/research-funding/funding-programmes/helmholtz-visiting-researcher-grant.html",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -2987,9 +3895,44 @@
 "open"
 ]
 },
+"hipeac-acaces-grants": {
+"http": 200,
+"link": "https://www.hipeac.net/news/7140/acaces-2026-open-applications/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"05-01",
+"07-12",
+"open"
+]
+},
+"hipeac-student-challenge": {
+"http": 200,
+"link": "https://www.hipeac.net/news/7147/hipeac-student-challenge-2027-open-applications/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-20",
+"open"
+]
+},
 "hkpfs": {
 "http": 200,
 "link": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"hl-klemove-rd-scholar": {
+"http": 200,
+"link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50018164",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"hmg-autonomous-driving-challenge": {
+"http": 200,
+"link": "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000172776",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3046,7 +3989,6 @@
 "horizon-cl4-2027-frontier-ai-safe": {
 "http": 200,
 "link": "https://www.horizon-europe.gouv.fr/eu-frontier-ai-initiative-developing-frontier-ai-solutions-are-safe-and-computationally-efficient",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3054,7 +3996,6 @@
 "horizon-cl4-2027-human-ai-collaboration": {
 "http": 200,
 "link": "https://www.horizon-europe.gouv.fr/new-approaches-humanai-collaboration-workforce-future-ria-made-europe-and-ai-data-and-robotics",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3089,6 +4030,39 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"hotchips-student-volunteer": {
+"http": 200,
+"link": "https://hotchips.org/volunteering/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"hotnets-student-travel": {
+"http": 200,
+"link": "https://conferences.sigcomm.org/hotnets/2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-16",
+"closed"
+]
+},
+"hpc-student-cohort": {
+"http": 200,
+"link": "https://tc.computer.org/tcpp/2025/09/19/hpc-student-cohort-announcement/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"hpca-cgo-ppopp-volunteers": {
+"http": 200,
+"link": "https://2026.hpca-conf.org/track/volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-05"
+]
+},
 "hpci-japan": {
 "http": -1,
 "link": "https://www.hpci-office.jp/en/using_hpci",
@@ -3098,15 +4072,34 @@
 },
 "hri-pioneers": {
 "http": 200,
-"link": "https://website-598.pages.dev/apply",
+"link": "https://hripioneers.org",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"02-08",
-"03-01",
-"03-05",
 "2027-01-02",
 "2027-03-08"
+]
+},
+"hri-student-design-competition": {
+"http": 200,
+"link": "https://humanrobotinteraction.org/2027/student-design-competition/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-18",
+"2027-01-02"
+]
+},
+"hri-student-volunteer": {
+"http": 200,
+"link": "https://humanrobotinteraction.org/2027/student-volunteers/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-08",
+"2027-01-15",
+"2027-01-20",
+"2027-01-27"
 ]
 },
 "huggingface-academia-hub": {
@@ -3181,6 +4174,20 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"hyundai-h-mobility-class": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24776",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-03",
+"03-23",
+"04-20",
+"06-26",
+"07-20",
+"08-14"
+]
+},
 "hyundai-mobis-scholar": {
 "http": 200,
 "link": "https://cse.snu.ac.kr/ko/community/notice/25599",
@@ -3189,6 +4196,16 @@
 "signals": [
 "09-11",
 "09-29"
+]
+},
+"iacr-student-stipends": {
+"http": 200,
+"link": "https://crypto.iacr.org/2026/support.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-10",
+"07-17"
 ]
 },
 "iaifi-summer-school": {
@@ -3200,6 +4217,31 @@
 "2027-02-08",
 "2027-08-02"
 ]
+},
+"iapr-jk-aggarwal-prize": {
+"http": 200,
+"link": "https://iapr.org/awards/iapr-prizes-and-awards/j-k-aggarwal-prize/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2028-01-31"
+]
+},
+"iapr-maria-petrou-prize": {
+"http": 200,
+"link": "https://iapr.org/awards/iapr-prizes-and-awards/maria-petrou-prize/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2028-01-31"
+]
+},
+"iapr-research-scholarships": {
+"http": 200,
+"link": "https://iapr.org/about-us/iapr-education-committee-research-scholarship-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "iaps-ai-policy-fellowship": {
 "http": 200,
@@ -3233,12 +4275,89 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"ica-asa-young-scientist-grants": {
+"http": 200,
+"link": "https://acousticalsociety.org/grants-sudsidies/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "icaps-dissertation-award": {
 "http": 200,
 "link": "https://groups.google.com/g/planning-list/c/1CxJ6_mg88g",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"icassp-2027-grand-challenges": {
+"http": 200,
+"link": "https://2027.ieeeicassp.org/?p=5002",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"05-16",
+"2026-12-17",
+"2026-12-18",
+"2026-12-20",
+"2026-12-21",
+"2026-12-22",
+"2026-12-24",
+"2026-12-30",
+"2027-01-07",
+"2027-01-10",
+"2027-01-11",
+"2027-01-14",
+"2027-01-18",
+"2027-01-21",
+"2027-01-23",
+"2027-01-25",
+"2027-01-28",
+"2027-05-21",
+"open"
+]
+},
+"icassp-student-volunteers": {
+"http": 200,
+"link": "https://2026.ieeeicassp.org/call-for-student-volunteers/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed",
+"open"
+]
+},
+"iccad-cad-contest": {
+"http": 200,
+"link": "https://www.iccad-contest.org/Problems.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"iccad-cadathlon": {
+"http": 200,
+"link": "https://iccad.com/2026/cadathlon-at-iccad-2026",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"iccad-src": {
+"http": 200,
+"link": "https://iccad.com/2026/student-research-competition",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"iccad-student-scholar-program": {
+"http": 200,
+"link": "https://iccad.com/2026/student-scholar-program",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-08",
+"closed"
+]
 },
 "iccv-2027-support": {
 "http": 200,
@@ -3258,6 +4377,48 @@
 "2027-03-24"
 ]
 },
+"icdar-doctoral-consortium": {
+"http": 200,
+"link": "https://icdar2026.org/index.php/call-for-doctoral-consortium/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"08-31"
+]
+},
+"icdar-iapr-travel-stipend": {
+"http": 200,
+"link": "https://icdar2026.org/index.php/financial-support/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-30"
+]
+},
+"icdar-young-investigator-award": {
+"http": 200,
+"link": "https://iapr.org/awards/technical-committee-awards/icdar-awards/young-investigator/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"icde-phd-symposium": {
+"http": 200,
+"link": "https://icde2027.github.io/cf-phd-symposium.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-01",
+"2027-03-10"
+]
+},
+"icde-student-travel": {
+"http": 200,
+"link": "https://icde2026.github.io/travel-grants.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "icerm-workshops": {
 "http": 200,
 "link": "https://icerm.brown.edu/program/topical_workshop/tw-27-eai",
@@ -3266,6 +4427,13 @@
 "signals": [
 "05-17"
 ]
+},
+"icfp-volunteers": {
+"http": 200,
+"link": "https://icfp26.sigplan.org/track/icfp-2026-icfp-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "iclr-financial-assistance": {
 "http": 200,
@@ -3371,6 +4539,79 @@
 "closed"
 ]
 },
+"icnp-travel-grant": {
+"http": 200,
+"link": "https://icnp26.cs.ucr.edu/travelgrant.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-05"
+]
+},
+"icra-2027-travel-grant": {
+"http": 200,
+"link": "https://2027.ieee-icra.org/?p=648",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"icra2027-rgmc": {
+"http": 200,
+"link": "https://sites.google.com/view/rgmcomp",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"05-23",
+"2027-02-11",
+"2027-03-15",
+"2027-03-21",
+"2027-05-28",
+"open",
+"rolling"
+]
+},
+"ics-travel-grants": {
+"http": 200,
+"link": "https://dipsa-qub.github.io/ICS2026-webpage/students-early-career/travel-grants.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"icse-doctoral-symposium": {
+"http": 200,
+"link": "https://conf.researchr.org/track/icse-2027/icse-2027-doctoral-symposium",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-26",
+"2027-05-01"
+]
+},
+"icse-smew": {
+"http": 200,
+"link": "https://conf.researchr.org/track/icse-2027/icse-2027-student-mentoring-workshop--smew-",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-05-01"
+]
+},
+"icse-student-volunteers-2027": {
+"http": 200,
+"link": "https://conf.researchr.org/track/icse-2027/icse-2027-student-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-13",
+"04-25",
+"2027-01-08",
+"2027-01-22",
+"2027-01-29",
+"2027-05-01"
+]
+},
 "icvss": {
 "http": 200,
 "link": "https://icvss.dmi.unict.it/icvss2026/",
@@ -3378,9 +4619,37 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"idec-mpw-chip-fabrication": {
+"http": 200,
+"link": "https://zdnet.co.kr/view/?no=20260702182237",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"idec-system-semiconductor-design-challenge": {
+"http": 200,
+"link": "https://zdnet.co.kr/view/?no=20260702182237",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "ieee-ais-10-to-watch": {
 "http": 200,
 "link": "https://www.computer.org/ai10",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ieee-biometrics-doctoral-dissertation-award": {
+"http": 200,
+"link": "https://ieee-biometrics.org/awards/best-doctoral-dissertation-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ieee-biometrics-travel-grants": {
+"http": 200,
+"link": "https://ieee-biometrics.org/get-involved/ece-travel-grant-program/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3450,6 +4719,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"ieee-sp-student-travel": {
+"http": 200,
+"link": "https://sp2026.ieee-security.org/travel_grants.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "ieee-sps-dissertation-award": {
 "http": 200,
 "link": "https://signalprocessingsociety.org/our-story/news-updates/2026/08/reminder-deadline-approaching-2026-ieee-sps-award-nominations",
@@ -3470,12 +4746,77 @@
 "09-15"
 ]
 },
+"ieee-tcde-rising-star": {
+"http": 200,
+"link": "https://tc.computer.org/tcde/awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-02-06"
+]
+},
+"ieee-vast-challenge": {
+"http": 200,
+"link": "https://vast-challenge.github.io/2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ieee-vip-cup": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/our-story/news-updates/2026/11/call-proposals-organize-2027-video-and-image-processing-cup-vip-cup",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-18",
+"2027-01-15",
+"2027-01-18",
+"2027-01-25",
+"2027-02-01",
+"2027-03-12"
+]
+},
 "ieee-vis-dc": {
 "http": 200,
 "link": "https://nc.ieeevis.org/year/2026/info/call-participation/doctoral-colloquium/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"ieee-vr-2027-student-volunteers": {
+"http": 200,
+"link": "https://ieeevr.org/2027/contribute/student-volunteers/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-27",
+"2027-01-09",
+"2027-01-30",
+"2027-03-03"
+]
+},
+"ieee-vr-3dui-contest": {
+"http": 200,
+"link": "https://ieeevr.org/2027/contribute/3dui-contest/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-27",
+"2027-01-12",
+"2027-03-03"
+]
+},
+"ieee-vr-doctoral-consortium": {
+"http": 200,
+"link": "https://ieeevr.org/2027/contribute/doctoral-consortium/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-27",
+"2026-12-22",
+"2027-01-05",
+"2027-03-03"
+]
 },
 "ieee-wie-travel-grants": {
 "http": 200,
@@ -3524,6 +4865,36 @@
 "signals": [
 "closed"
 ]
+},
+"igarss-3mt": {
+"http": 200,
+"link": "https://2026.ieeeigarss.org/young_professionals.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"igarss-student-paper-competition": {
+"http": 200,
+"link": "https://www.grss-ieee.org/resources/awards/ieee-grss-student-prize-paper-awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ihpcss": {
+"http": 200,
+"link": "https://www.epcc.ed.ac.uk/whats-happening/articles/international-hpc-summer-school-2026",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"iiswc-student-travel-grant": {
+"http": 200,
+"link": "https://iiswc.org/iiswc2026/stg.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "iitp-ai-innovation-talent": {
 "http": -1,
@@ -3671,6 +5042,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"imc-travel-grants": {
+"http": 200,
+"link": "https://conferences.sigcomm.org/imc/2026/travel-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "imminent-research-grants": {
 "http": 200,
 "link": "https://imminent.translated.com/apply-for-your-grants",
@@ -3695,6 +5073,13 @@
 "signals": [
 "rolling"
 ]
+},
+"infocom-student-travel": {
+"http": 200,
+"link": "https://infocom2026.ieee-infocom.org/student-travel-grant",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "inkhaven": {
 "http": 200,
@@ -3731,6 +5116,13 @@
 "03-09",
 "06-01"
 ]
+},
+"intel-inrc": {
+"http": 200,
+"link": "https://www.intel.com/content/www/us/en/research/neuromorphic-community.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "interspeech-2027-calls": {
 "http": 200,
@@ -3778,6 +5170,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"ipdps-student-travel-grant": {
+"http": 200,
+"link": "https://www.ipdps.org/ipdps2026/2026-student-travel.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "ipesk-next-engineer": {
 "http": 200,
 "link": "https://cse.snu.ac.kr/ko/community/notice/25757",
@@ -3785,9 +5184,106 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"iros-sdc-travel": {
+"http": 200,
+"link": "https://2026.ieee-iros.org/attend/iros-sdc-travel-award-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"iros-volunteers": {
+"http": 200,
+"link": "https://2026.ieee-iros.org/attend/volunteer-opportunities/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"irtf-anrp": {
+"http": 200,
+"link": "https://irtf.org/anrp",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-11",
+"open"
+]
+},
+"irtf-diversity-travel-grants": {
+"http": 200,
+"link": "https://irtf.org/travelgrants/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-06"
+]
+},
+"isbi-2027-challenges": {
+"http": 200,
+"link": "https://biomedicalimaging.org/2027/challenges/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"isc-student-cluster-competition": {
+"http": 200,
+"link": "https://isc-hpc.com/program/student-cluster-competition/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-26",
+"2027-03-08",
+"2027-04-23",
+"2027-05-07",
+"2027-06-08",
+"2027-06-10"
+]
+},
+"isc-student-volunteer": {
+"http": 200,
+"link": "https://isc-hpc.com/program/student-volunteer-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-07",
+"2027-02-14",
+"2027-03-01"
+]
+},
+"isca-doctoral-consortium": {
+"http": 200,
+"link": "https://www.interspeech2025.org/students",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "isca-grants": {
 "http": 200,
 "link": "https://isca-speech.org/Grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"isca-sac-mentoring": {
+"http": 200,
+"link": "https://isca-speech.org/page-18336",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"isca-student-travel-grant": {
+"http": 200,
+"link": "https://iscaconf.org/isca2026/attend/travelgrants.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-27"
+]
+},
+"isca-training-schools": {
+"http": 200,
+"link": "https://isca-speech.org/Training-Schools-Program",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -3802,6 +5298,51 @@
 "2027-04-30"
 ]
 },
+"ismar-doctoral-consortium": {
+"http": 0,
+"link": "https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2026/003273.html",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"ismar-student-volunteers": {
+"http": 0,
+"link": "https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2026/003296.html",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"ismir-grants": {
+"http": 200,
+"link": "https://ismir2026.ismir.net/financial-support",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ismir-new-paper-mentoring": {
+"http": 200,
+"link": "https://ismir2026.ismir.net/mentoring",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-15",
+"closed"
+]
+},
+"ismir-volunteers-call": {
+"http": 200,
+"link": "https://ismir2026.ismir.net/call-for-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ismrm-educational-stipend": {
+"http": 200,
+"link": "https://www.ismrm.org/26m/stipends/educational-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "iso-iec-sc42": {
 "http": 403,
 "link": "https://www.iso.org/committee/6794475.html",
@@ -3809,12 +5350,53 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"isoc-fellowship": {
+"http": 200,
+"link": "https://www.internetsociety.org/fellowships/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-18",
+"2026-12-21",
+"2027-02-19",
+"rolling"
+]
+},
 "ispa-inspection-prize": {
 "http": 200,
 "link": "https://survivalandflourishing.com/ispa-prize",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"ispass-student-travel-grant": {
+"http": 200,
+"link": "https://www.sigarch.org/call-participation/ispass-2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-26",
+"open"
+]
+},
+"isprs-c-p-lo-travel-grant": {
+"http": 200,
+"link": "https://isprs.org/society/awards/lo.aspx",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"isprs-step-summer-schools": {
+"http": 200,
+"link": "https://sc.isprs.org/summer_schools/summer-schools/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-19",
+"08-09",
+"11-15",
+"11-22"
+]
 },
 "ista-isternship": {
 "http": 200,
@@ -3824,6 +5406,33 @@
 "signals": [
 "rolling"
 ]
+},
+"itss-best-dissertation": {
+"http": 200,
+"link": "https://ieee-itss.org/awards/best-dissertation/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"itss-travel-grant": {
+"http": 200,
+"link": "https://ieee-itss.org/conf/travel-grants/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-15",
+"01-31",
+"05-01",
+"05-15",
+"open"
+]
+},
+"itss-young-researcher": {
+"http": 200,
+"link": "https://ieee-itss.org/awards/young-researcher/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "iui-2027-student-grants": {
 "http": 200,
@@ -3853,6 +5462,35 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"iwslt-2027-shared-tasks": {
+"http": 200,
+"link": "https://iwslt.org/2027/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-01",
+"03-20",
+"04-03",
+"04-15",
+"04-21",
+"04-30",
+"05-07",
+"06-14",
+"07-07",
+"07-18",
+"08-18",
+"rolling"
+]
+},
+"jane-street-asic-competition": {
+"http": 200,
+"link": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-18"
+]
 },
 "jane-street-grf": {
 "http": 200,
@@ -3916,6 +5554,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"jsalt-2027": {
+"http": 403,
+"link": "https://www.clsp.jhu.edu/2027-jelinek-workshop-on-speech-language-technologies/",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "jsps-postdoc-standard": {
 "http": 200,
 "link": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html",
@@ -3953,6 +5598,31 @@
 "http": 404,
 "link": "https://grad.uchicago.edu/fellowship/jump-trading-phd-fellowship/",
 "reach": "gone",
+"seen": "2026-12-17",
+"signals": []
+},
+"jungsoo-overseas-grad": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24752",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"k-ai-manufacturing-data-contest": {
+"http": 200,
+"link": "https://www.all-con.co.kr/view/contest/541637",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"08-24",
+"09-17",
+"closed"
+]
+},
+"k-health-data-contest": {
+"http": 200,
+"link": "https://daker.ai/public/hackathons/2026-k-health-unreleased-data-utilization-competit",
+"reach": "empty",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -4001,6 +5671,33 @@
 "06-25"
 ]
 },
+"kait-ai-chip-camp": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/25553",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kar-robot-dispatch": {
+"http": 200,
+"link": "https://www.korearobot.or.kr/information/notice_view.htm?idx=30814",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kasa-space-hackathon": {
+"http": 200,
+"link": "https://thinkyou.co.kr/extAct/66741/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-25",
+"2026-12-20",
+"2026-12-30",
+"2026-12-31",
+"2027-01-04"
+]
+},
 "kast-rising-scientist": {
 "http": 200,
 "link": "https://www.kast.or.kr/kr/notice/notice.php",
@@ -4022,9 +5719,7 @@
 "link": "https://vsrp.kaust.edu.sa",
 "reach": "ok",
 "seen": "2026-12-17",
-"signals": [
-"rolling"
-]
+"signals": []
 },
 "kcvs-sanguk-lee-prize": {
 "http": 200,
@@ -4074,6 +5769,16 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"keit-ai-life-solution": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24477",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-03",
+"12-02"
+]
+},
 "kfas-programs": {
 "http": 0,
 "link": "https://apply.kfas.or.kr/",
@@ -4090,6 +5795,68 @@
 "03-13",
 "03-23"
 ]
+},
+"kics-early-career-award": {
+"http": 200,
+"link": "https://www.kics.or.kr/html/?pmode=BBBnotice&smode=view&seq=4984",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-01",
+"10-30",
+"10-31",
+"11-01",
+"11-27"
+]
+},
+"kics-research-support": {
+"http": 200,
+"link": "https://www.kics.or.kr/html/?pmode=academic",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kics-scholarship": {
+"http": 200,
+"link": "https://www.kics.or.kr/html/?pmode=BBBnotice&smode=view&seq=4839",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-16",
+"05-14",
+"05-26",
+"06-17",
+"closed"
+]
+},
+"kiee-power-ai-contest": {
+"http": 200,
+"link": "https://www.kiee.or.kr/informations/?e_type=domestic&c_id=365",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"09-16",
+"09-20",
+"09-23",
+"09-25",
+"09-27",
+"10-01",
+"10-23"
+]
+},
+"kiisc-crypto-research-grant": {
+"http": 200,
+"link": "https://kiisc.or.kr/bbs/nn/article/5259",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kiisc-itplatform-research-grant": {
+"http": 200,
+"link": "https://kiisc.or.kr/bbs/nn/article/5240",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "kiise-awards": {
 "http": 200,
@@ -4122,18 +5889,32 @@
 "seen": "2026-12-17",
 "signals": []
 },
-"kisti-beginner": {
+"kisia-ctf": {
 "http": 200,
-"link": "https://www.ksc.re.kr/jwsc/cbsyj/cbsyjsg",
-"missed": 1,
+"link": "https://m.boannews.com/html/detail.html?idx=144965",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
+"kisti-beginner": {
+"http": 200,
+"link": "https://www.ksc.re.kr/jwsc/cbsyj/cbsyjsg",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kisti-data-ai-analysis-contest": {
+"http": 200,
+"link": "https://www.all-con.co.kr/view/contest/541185",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
 "kisti-hangang-creative-grand": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1426",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4147,7 +5928,6 @@
 "kisti-hangang-exploratory": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1423",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4158,7 +5938,6 @@
 "kisti-neuron": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1421",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4169,9 +5948,37 @@
 "closed"
 ]
 },
+"kma-climate-ai-hackathon": {
+"http": 200,
+"link": "https://weatherhackathon.kr/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-22",
+"closed"
+]
+},
+"kma-weather-bigdata-contest": {
+"http": 200,
+"link": "https://bd.kma.go.kr/contest/info_04.do",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-08",
+"07-13",
+"08-05"
+]
+},
 "kmcc-genai-risk-hunt": {
 "http": 200,
 "link": "https://cse.snu.ac.kr/ko/community/notice/25667",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kmi-ocean-ai-contest": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24503",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -4231,6 +6038,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"korea-europe-marine-mobility": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24697",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "korea-france-star": {
 "http": -1,
 "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1258498",
@@ -4249,6 +6063,13 @@
 "http": -1,
 "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1261903",
 "reach": "robots",
+"seen": "2026-12-17",
+"signals": []
+},
+"korea-semiconductor-design-contest": {
+"http": 200,
+"link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290362",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -4296,6 +6117,25 @@
 "seen": "2026-12-17",
 "signals": [
 "2026-12-27"
+]
+},
+"kros-ai-robotics-school": {
+"http": 200,
+"link": "https://kros.org/conference/conference01_1.asp?AC=2",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"kros-red-awards-krocs": {
+"http": 200,
+"link": "https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260604&CpPage=#CONF",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-30",
+"2027-01-07",
+"2027-02-14",
+"closed"
 ]
 },
 "ksea-kusco-grad-scholarship": {
@@ -4465,6 +6305,27 @@
 "10-22"
 ]
 },
+"lgd-lgenius-master": {
+"http": 200,
+"link": "https://inthiswork.com/archives/392594",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"lge-rd-scholar": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/ko/community/notice/24895",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"libribrain-pnpl-competition": {
+"http": 200,
+"link": "https://libribrain.com/editions/2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "lightcone-commons": {
 "http": 200,
 "link": "https://www.lightconecommons.com/apply",
@@ -4500,6 +6361,15 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"llvm-student-travel-grant": {
+"http": 200,
+"link": "https://hotcrp.llvm.org/eurollvm2026-students/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "longview-power-concentration": {
 "http": 200,
 "link": "https://www.longview.org/request-for-proposals-on-extreme-power-concentration/",
@@ -4510,6 +6380,20 @@
 "open",
 "rolling"
 ]
+},
+"lpcvc": {
+"http": 200,
+"link": "https://www.qualcomm.com/developer/blog/2026/09/edge-ai-model-optimisation-lpcvc-2026",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"luma-academic-education-program": {
+"http": 200,
+"link": "https://lumalabs.ai/education/educator",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "lxmls": {
 "http": 200,
@@ -4549,6 +6433,13 @@
 "http": 200,
 "link": "https://macroscopic.org/about",
 "reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"mai-medical-ai-contest": {
+"http": 202,
+"link": "https://dacon.io/competitions/official/236630/overview/description",
+"reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -4615,6 +6506,15 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"marktoberdorf-school": {
+"http": 200,
+"link": "https://sites.google.com/view/marktoberdorf2026/participation",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "mars-caish": {
 "http": 200,
 "link": "https://caish.org/mars",
@@ -4629,6 +6529,16 @@
 "seen": "2026-12-17",
 "signals": [
 "closed"
+]
+},
+"mathworks-global-student-challenge": {
+"http": 200,
+"link": "https://www.mathworks.com/academia/students/competitions/student-challenge.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-03-05",
+"2027-04-20"
 ]
 },
 "mathworks-research-support": {
@@ -4786,6 +6696,13 @@
 "2027-03-15"
 ]
 },
+"miccai-challenges": {
+"http": 200,
+"link": "https://miccai.org/index.php/special-interest-groups/challenges/miccai-registered-challenges/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "miccai-doctoral-symposium": {
 "http": 200,
 "link": "https://miccai.org/2026/07/11/call-for-submissions-miccai-2026-doctoral-symposium/",
@@ -4803,6 +6720,50 @@
 "seen": "2026-12-17",
 "signals": [
 "rolling"
+]
+},
+"miccai-society-mentorship-program": {
+"http": 200,
+"link": "https://miccai.org/job-board/miccai-society-mentorship-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"rolling"
+]
+},
+"miccai-student-board": {
+"http": 200,
+"link": "https://miccai-sb.github.io/apply",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
+"micro-src": {
+"http": 200,
+"link": "https://www.sigarch.org/call-contributions/acm-student-research-competition-src-micro-2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"micro-student-travel-grant": {
+"http": 200,
+"link": "https://www.microarch.org/micro59/attend/travelgrants.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-31"
+]
+},
+"microchip-polarfire-fpga-contest": {
+"http": 200,
+"link": "https://www.microchip.com/en-us/campaigns/polarfire-fpga-design-contest",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-03-27",
+"2027-05-15"
 ]
 },
 "microsoft-afmr": {
@@ -4875,6 +6836,13 @@
 "rolling"
 ]
 },
+"midl-doctoral-symposium": {
+"http": 200,
+"link": "https://2026.midl.io/doctoral",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "mila-research-internship": {
 "http": 200,
 "link": "https://mila.quebec/en/prospective-students/research-internships",
@@ -4901,6 +6869,15 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"mirex": {
+"http": 200,
+"link": "https://groups.google.com/g/musicalmetacreation/c/TBftUljQzLo",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
 },
 "miri-tgt-fellowship": {
 "http": 200,
@@ -5018,12 +6995,49 @@
 "closed"
 ]
 },
+"mlsys-flashinfer-kernel-contest": {
+"http": 200,
+"link": "https://mlsys26.flashinfer.ai",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "mlsys-travel-grants": {
 "http": 200,
 "link": "https://mlsys.org/Conferences/2026/CallForTravelGrants",
 "reach": "empty",
 "seen": "2026-12-17",
 "signals": []
+},
+"mnd-military-ai-contest": {
+"http": 200,
+"link": "https://dhnews.co.kr/news/view/1065590118645601",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"09-01",
+"09-30",
+"10-10",
+"11-18"
+]
+},
+"mobicom-travel-grant": {
+"http": 200,
+"link": "https://sigmobile.org/mobicom/2026/grants.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-26"
+]
+},
+"mobisys-student-travel-grant": {
+"http": 200,
+"link": "https://sigmobile.org/mobisys/2026/student_travel_grant/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-21"
+]
 },
 "modal-for-academics": {
 "http": 200,
@@ -5069,6 +7083,22 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"molit-university-ai-sw-mobility-contest": {
+"http": 200,
+"link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288613",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"mongodb-educators": {
+"http": 200,
+"link": "https://mongodb.com/academia",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "mongodb-phd-fellowship": {
 "http": 200,
 "link": "https://www.mongodb.com/academia/phd-fellowship",
@@ -5077,6 +7107,13 @@
 "signals": [
 "open"
 ]
+},
+"moonju-ai-ict-scholarship": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24754",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "mozilla-fellows-2027": {
 "http": 200,
@@ -5104,12 +7141,37 @@
 "msit-ai-digital-paper": {
 "http": 200,
 "link": "https://www.theteams.kr/activities/page/327842/lc",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
 "06-15",
 "09-26"
+]
+},
+"msit-ai-social-challenge": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/25569",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"msit-my-chip-contest": {
+"http": 200,
+"link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290362",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"msr-2027-mining-challenge": {
+"http": 200,
+"link": "https://2027.msrconf.org/track/msr-2027-mining-challenge",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-18",
+"2026-12-23",
+"2027-01-19",
+"2027-01-26"
 ]
 },
 "msra-startrack-scholars": {
@@ -5141,6 +7203,13 @@
 "2027-04-03",
 "2027-04-22"
 ]
+},
+"my-chip-mpw-service": {
+"http": 200,
+"link": "https://www.etri.re.kr/semilab/newsletter/newsletter_vol8.pdf",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
 },
 "naacl-2027-srw": {
 "http": 200,
@@ -5380,6 +7449,13 @@
 "2027-08-31"
 ]
 },
+"nhn-game-ai-hackathon": {
+"http": 0,
+"link": "https://m.site.naver.com/2cl1f",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
 "nih-k99-r00": {
 "http": 403,
 "link": "https://www.ninds.nih.gov/funding/training-career-development/postdoctoral-fellows/nih-pathway-independence-award",
@@ -5422,6 +7498,15 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"nist-sre": {
+"http": 200,
+"link": "https://sre.nist.gov/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-03"
+]
+},
 "nlnet": {
 "http": 200,
 "link": "https://nlnet.nl/propose/",
@@ -5447,6 +7532,22 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"nova-medical-agent": {
+"http": 530,
+"link": "https://nova.snubhai.org/",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"npark-satellite-ai": {
+"http": 200,
+"link": "https://www.all-con.co.kr/view/contest/540817",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
 },
 "npj-digital-medicine-editorial-fellowship": {
 "http": 200,
@@ -5539,6 +7640,20 @@
 "nsf-satc-2": {
 "http": 200,
 "link": "https://www.nsf.gov/funding/opportunities/satc-20-security-privacy-trust-cyberspace/nsf25-515/solicitation",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ntcir-19": {
+"http": 200,
+"link": "https://research.nii.ac.jp/ntcir/ntcir-19/howto.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ntire-challenges": {
+"http": 200,
+"link": "https://ntire-sr.github.io/2026",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -5757,16 +7872,30 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"oplss": {
+"http": 200,
+"link": "https://www.cs.uoregon.edu/research/summerschool",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
 "optimization-grand-challenge": {
-"http": 403,
+"http": 200,
 "link": "https://optichallenge.com/",
-"reach": "blocked",
+"reach": "empty",
 "seen": "2026-12-17",
 "signals": []
 },
 "oracle-for-research": {
 "http": 200,
 "link": "https://www.oracle.com/research/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"oss-contribution-academy": {
+"http": 200,
+"link": "https://www.contribution.ac/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -5831,6 +7960,13 @@
 "05-18"
 ]
 },
+"overleaf-institutional": {
+"http": 200,
+"link": "https://www.overleaf.com/for/institutions-using-overleaf",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "owain-evans-fellowship": {
 "http": 200,
 "link": "https://aisfoundation.ai/owain-evans-fellowship",
@@ -5885,6 +8021,29 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"pakdd-student-travel": {
+"http": 200,
+"link": "https://pakdd.org//awards.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-31"
+]
+},
+"pami-thomas-huang-memorial-prize": {
+"http": 200,
+"link": "https://tc.computer.org/tcpami/awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"pami-young-researcher-award": {
+"http": 200,
+"link": "https://tc.computer.org/tcpami/awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "paradigm3-research-fund": {
 "http": 200,
 "link": "https://www.paradigm3.org/research/fund",
@@ -5908,6 +8067,13 @@
 "open"
 ]
 },
+"pathways-rss": {
+"http": 200,
+"link": "https://sites.google.com/uts.edu.au/pathwaysrss2026/apply",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "pd-soros": {
 "http": 200,
 "link": "https://pdsoros.org/eligibility/",
@@ -5919,9 +8085,28 @@
 "rolling"
 ]
 },
+"perception-test-challenge": {
+"http": 200,
+"link": "https://perception-test-challenge.github.io/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-15",
+"08-27",
+"08-31",
+"09-03"
+]
+},
 "perplexity-education-pro": {
 "http": 200,
 "link": "https://studentdiscount.io/blog/perplexity-student-discount",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"pets-stipends": {
+"http": 200,
+"link": "https://petsymposium.org/2026/stipends.php",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -5949,6 +8134,33 @@
 "seen": "2026-12-17",
 "signals": [
 "closed"
+]
+},
+"planet-education-research": {
+"http": 200,
+"link": "https://support.planet.com/hc/en-us/articles/360016570538",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
+"pldi-student-volunteers": {
+"http": 200,
+"link": "https://pldi26.sigplan.org/track/pldi-2026-student-volunteering",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-05"
+]
+},
+"plmw-popl": {
+"http": 200,
+"link": "https://popl27.sigplan.org/home/PLMW-POPL-2027",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-12"
 ]
 },
 "policy-generalist-safety-programs": {
@@ -5989,6 +8201,16 @@
 "closed"
 ]
 },
+"popl-volunteers": {
+"http": 200,
+"link": "https://popl27.sigplan.org/track/POPL-2027-student-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-11",
+"12-05"
+]
+},
 "posco-overseas-phd": {
 "http": 200,
 "link": "https://futurechosun.com/archives/146718",
@@ -6004,6 +8226,16 @@
 "reach": "robots",
 "seen": "2026-12-17",
 "signals": []
+},
+"postech-oibc-contest": {
+"http": 200,
+"link": "https://linkareer.com/activity/353328",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"ended",
+"open"
+]
 },
 "preference-model-fellowship": {
 "http": 200,
@@ -6079,6 +8311,16 @@
 "open"
 ]
 },
+"pumps-ai-summer-school": {
+"http": 200,
+"link": "https://pumps.bsc.es/attending/application-form",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"05-03",
+"07-13"
+]
+},
 "qrt-imc-travel-grants": {
 "http": 200,
 "link": "https://builtin.com/job/qrt-travel-grant-icml-2026-apply-here/9382888",
@@ -6125,6 +8367,68 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"ras-academic-industrial-grant": {
+"http": 200,
+"link": "https://www.ieee-ras.org/industry-activities/awards-grants/industrial-academic-partnership/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
+"ras-emerging-voices": {
+"http": 200,
+"link": "https://www.ieee-ras.org/call-for-emerging-voices-early-career-speakers-for-the-tc-webinar-series/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ras-idea-travel-support": {
+"http": 200,
+"link": "https://www.ieee-ras.org/membership/expanding-collaboration-and-engagement-committee/idea-travel-support/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
+"ras-member-support-program": {
+"http": 200,
+"link": "https://www.ieee-ras.org/membership/member-support-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"ended"
+]
+},
+"ras-science-comm-ambassadors": {
+"http": 200,
+"link": "https://www.ieee-ras.org/call-for-humanoids-2026-science-communication-ambassadors/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ras-spirse": {
+"http": 200,
+"link": "https://www.ieee-ras.org/call-students-participating-in-ieee-robotic-standardization-efforts-spirse-2/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ras-standards-networking-prize": {
+"http": 200,
+"link": "https://sites.google.com/view/icra26-robotics-standards/how-ras-supports-students-in-robotics-standards",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"ras-young-reviewers": {
+"http": 200,
+"link": "https://www.ieee-ras.org/conferences-workshops/young-reviewers-program/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "ravensport-satml-2027": {
 "http": 200,
 "link": "https://github.com/alan-turing-institute/Ravensport-Competition",
@@ -6133,6 +8437,22 @@
 "signals": [
 "2027-02-19"
 ]
+},
+"recsys-challenge": {
+"http": 200,
+"link": "https://recsys.acm.org/?p=20494",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"09-28"
+]
+},
+"recsys-volunteers": {
+"http": 200,
+"link": "https://recsys.acm.org/recsys26/recsys-student-volunteers/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "region-restricted-safety-fellowships": {
 "http": 200,
@@ -6192,6 +8512,33 @@
 "open"
 ]
 },
+"riscv-lfx-mentorship": {
+"http": 200,
+"link": "https://riscv.org/community/mentorship/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"01-07",
+"01-08",
+"02-07",
+"02-08",
+"02-15",
+"02-16",
+"03-01",
+"03-16",
+"03-29",
+"04-05",
+"04-13",
+"04-14",
+"05-16",
+"05-18",
+"06-01",
+"10-01",
+"2027-05-31",
+"closed",
+"open"
+]
+},
 "rising-stars-asia-women": {
 "http": 200,
 "link": "https://www.t.u-tokyo.ac.jp/en/topics/tp2026-04-15-001",
@@ -6226,12 +8573,42 @@
 "closed"
 ]
 },
+"ro-man-volunteers": {
+"http": 200,
+"link": "https://ro-man2026.org/call-for-student-volunteers/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "roblox-graduate-fellowship": {
 "http": 404,
 "link": "https://grad.uchicago.edu/fellowship/roblox-graduate-fellowship/",
 "reach": "gone",
 "seen": "2026-12-17",
 "signals": []
+},
+"robocup-2027": {
+"http": 200,
+"link": "https://2027.robocup.org",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"robocup-2027-volunteer": {
+"http": 200,
+"link": "https://2027.robocup.org/volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"robocup-humanoid-robot-program": {
+"http": 200,
+"link": "https://robotprogram.robocup.org/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
 },
 "robocurve-benchmarks": {
 "http": 200,
@@ -6247,6 +8624,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"rond-masters-officer": {
+"http": 200,
+"link": "https://www.rond.or.kr",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "roots-of-progress-fellowship": {
 "http": 200,
 "link": "https://rootsofprogress.org/fellowship/",
@@ -6257,6 +8641,17 @@
 "06-01",
 "07-07",
 "closed"
+]
+},
+"roscon-diversity-scholarship": {
+"http": 200,
+"link": "https://discourse.openrobotics.org/t/call-for-proposals-global-roscon-2026-in-toronto/53171",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-05",
+"04-26",
+"open"
 ]
 },
 "royal-society-international-exchanges": {
@@ -6278,12 +8673,33 @@
 "seen": "2026-12-17",
 "signals": []
 },
-"rss-pioneers": {
+"rsna-ai-challenge": {
 "http": 200,
-"link": "https://sites.google.com/view/rsspioneers2026/apply",
+"link": "https://www.rsna.org/artificial-intelligence/ai-image-challenge",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"rss-early-career-spotlight": {
+"http": 200,
+"link": "https://roboticsconference.org/2026/program/earlycareer/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
+"rss-pioneers": {
+"http": 200,
+"link": "https://pioneers.roboticsconference.org/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-25",
+"2027-02-22",
+"2027-03-22",
+"2027-07-05"
+]
 },
 "runpod-academic": {
 "http": 200,
@@ -6302,6 +8718,13 @@
 "s-oil-next-scientist": {
 "http": 200,
 "link": "https://www.kast.or.kr/kr/support/award.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"s3p-summer-school": {
+"http": 200,
+"link": "https://www.cnit.it/?p=20324",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -6336,6 +8759,13 @@
 "2027-03-01",
 "rolling"
 ]
+},
+"samsung-ai-challenge": {
+"http": 202,
+"link": "https://dacon.io",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
 },
 "samsung-ai-researcher-of-the-year": {
 "http": 0,
@@ -6386,6 +8816,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"samsung-sds-research-scholar": {
+"http": 200,
+"link": "https://ee.kaist.ac.kr/wp-content/uploads/drupal/%5B%EC%82%BC%EC%84%B1SDS%5D%20%EC%97%B0%EA%B5%AC%EC%9E%A5%ED%95%99%EC%83%9D%20%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
 "samsung-sra-start": {
 "http": 200,
 "link": "https://sra.samsung.com/wp-content/uploads/2026/02/SRA-START-Brochure_26.pdf",
@@ -6406,6 +8843,58 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"sc-doctoral-showcase": {
+"http": 200,
+"link": "https://sc27.supercomputing.org/program/posters/doctoral-showcase/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-01",
+"2027-08-02",
+"2027-09-06",
+"2027-09-27"
+]
+},
+"sc-early-career-program": {
+"http": 200,
+"link": "https://sc26.supercomputing.org/program/early-career/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"08-10",
+"09-01",
+"09-15",
+"11-16",
+"closed"
+]
+},
+"sc-research-posters-src": {
+"http": 200,
+"link": "https://sc26.supercomputing.org/?p=4666",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"sc-student-cluster-competition": {
+"http": 200,
+"link": "https://sc26.supercomputing.org/student-cluster-competition/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"sc-student-volunteers": {
+"http": 200,
+"link": "https://sc26.supercomputing.org/?p=2450",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
 },
 "scaling-ai-safety-multi-agent": {
 "http": 200,
@@ -6591,7 +9080,6 @@
 "school-cn3ss": {
 "http": 200,
 "link": "https://www.ulster.ac.uk/conference/isrc-cn3-summer-school",
-"missed": 3,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -6773,6 +9261,15 @@
 "closed"
 ]
 },
+"school-ieeeras-germany": {
+"http": 200,
+"link": "https://events.vtools.ieee.org/m/564683",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
 "school-iitpcis": {
 "http": 200,
 "link": "https://sites.google.com/view/iitpieeecis",
@@ -6873,6 +9370,16 @@
 "seen": "2026-12-17",
 "signals": [
 "01-11"
+]
+},
+"school-pisa-field-robotics": {
+"http": 200,
+"link": "https://www.unipi.it/en/education/courses/summer-schools/field-robotics/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-07-12",
+"2027-09-10"
 ]
 },
 "school-pjait": {
@@ -6996,7 +9503,6 @@
 "school-viamadrid": {
 "http": 200,
 "link": "https://viamadrid.csic.es/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -7048,6 +9554,15 @@
 "open"
 ]
 },
+"seah-haiam-scholarship": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/25942",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-15"
+]
+},
 "seamls": {
 "http": 200,
 "link": "https://sites.google.com/view/seamls/faq",
@@ -7070,9 +9585,9 @@
 "signals": []
 },
 "sema-savings": {
-"http": 200,
+"http": -1,
 "link": "https://www.sema.or.kr/sema/main/contents.do?menuNo=200464",
-"reach": "ok",
+"reach": "robots",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -7109,6 +9624,13 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"seoul-tech-scholarship-foreign": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/24646",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "sf-alignment-workshop-2027": {
 "http": 200,
 "link": "https://www.far.ai/events/sf-aw-2027",
@@ -7127,12 +9649,50 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"sgi-summer-geometry-initiative": {
+"http": 200,
+"link": "https://sgi.mit.edu/how-apply",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sgp-graduate-school": {
+"http": 200,
+"link": "https://www.eg.org/wp/eg-events/geometry-processing/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "short-timelines-orientation-fund": {
 "http": 429,
 "link": "https://www.lesswrong.com/posts/GSC2PbQDiuXz3t9gz/announcing-the-short-timelines-orientation-fund",
 "reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
+},
+"sigarch-calm-mentoring": {
+"http": 200,
+"link": "https://www.sigarch.org/other-announcements/invitation-to-join-the-comp-arch-long-term-mentorship-program-calm/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigarch-tcca-dissertation-award": {
+"http": 200,
+"link": "https://www.sigarch.org/benefit/awards/acm-sigarch-ieee-cs-tcca-outstanding-dissertation-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigbed-src-esweek": {
+"http": 200,
+"link": "https://esweek.org/acm-sigbed-student-research-competition/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-10",
+"2027-10-15"
+]
 },
 "sigchi-development-fund": {
 "http": 200,
@@ -7144,6 +9704,36 @@
 "sigchi-dissertation-award": {
 "http": 200,
 "link": "https://sigchi.org/people/sigchi-awards/dissertation-award",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigcomm-dissertation-award": {
+"http": 200,
+"link": "https://www.sigcomm.org/awards/sigcomm-doctoral-dissertation-award",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigcomm-n2women-travel": {
+"http": 200,
+"link": "https://conferences.sigcomm.org/sigcomm/2026/n2women/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"08-17"
+]
+},
+"sigcomm-travel-grants": {
+"http": 200,
+"link": "https://conferences.sigcomm.org/sigcomm/2026/travel-grants/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigda-opda-dissertation-award": {
+"http": 200,
+"link": "https://www.sigda.org/acm-outstanding-ph-d-dissertation-award-in-electronic-design-automation/",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7161,6 +9751,22 @@
 "reach": "blocked",
 "seen": "2026-12-17",
 "signals": []
+},
+"siggraph-significant-new-researcher-award": {
+"http": 307,
+"link": "https://www.siggraph.org/about/awards/significant-new-researcher-award/",
+"reach": "blocked",
+"seen": "2026-12-17",
+"signals": []
+},
+"siggraph-student-research-competition": {
+"http": 200,
+"link": "https://s2026.siggraph.org/event/student-research-competition/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
 },
 "siggraph-thesis-fast-forward": {
 "http": 200,
@@ -7203,6 +9809,28 @@
 "05-31"
 ]
 },
+"sighpc-travel-grants": {
+"http": 200,
+"link": "https://sites.google.com/sighpc.org/meetingyourneeds/opportunities/travel-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-17",
+"08-31",
+"09-02",
+"12-30"
+]
+},
+"sigir-chiir-dc": {
+"http": 200,
+"link": "https://chiir2027.github.io/doctoral-consortium-papers.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-12",
+"2027-03-07"
+]
+},
 "sigir-student-travel-grants": {
 "http": 200,
 "link": "https://sigir.org/general-information/travel-grants/",
@@ -7228,9 +9856,25 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"sigmetrics-student-grants": {
+"http": 200,
+"link": "https://sigmetrics.org/sigmetrics2026/student_grants.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-08"
+]
+},
 "sigmm-phd-thesis-award": {
 "http": 200,
 "link": "https://www.sigmm.org/Awards/thesisaward",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigmm-student-travel-grants": {
+"http": 200,
+"link": "https://2026.acmmm.org/site/student-travel-awards.html",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7245,6 +9889,45 @@
 "sigmod-jim-gray-award": {
 "http": 200,
 "link": "https://www.sigmod.org/sigmod-awards/sigmod-jim-gray-doctoral-dissertation-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigmod-programming-contest": {
+"http": 200,
+"link": "https://sigmod-contest-2025.github.io",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-17"
+]
+},
+"sigmod-student-travel": {
+"http": 200,
+"link": "https://2025.sigmodconf.hosting.acm.org/travel_awards.shtml",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"04-13"
+]
+},
+"sigops-childcare-travel": {
+"http": 200,
+"link": "https://www.sigops.org/conferences/cctsp/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigops-ritchie-award": {
+"http": 200,
+"link": "https://www.sigops.org/?p=12",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigplan-long-term-mentoring": {
+"http": 200,
+"link": "https://sigplan.org/LongTermMentoring",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7268,6 +9951,25 @@
 "sigsac-dissertation-award": {
 "http": 200,
 "link": "https://sigsac.org/award/diss-awards.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sigsoft-caps": {
+"http": 200,
+"link": "https://conf.researchr.org/attending/icse-2027/travel-support",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"12-05",
+"2026-12-20",
+"2027-01-17",
+"2027-05-01"
+]
+},
+"sigsoft-dissertation-award": {
+"http": 200,
+"link": "https://www2.sigsoft.org/awards/dissertation",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7311,6 +10013,23 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"sk-innovation-ai-impact": {
+"http": 200,
+"link": "https://skimpactai.com/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"05-11",
+"06-12"
+]
+},
+"skt-fly-ai": {
+"http": 200,
+"link": "https://www.skttechacademy.com/",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
 "sloan-exploratory-technology": {
 "http": 200,
 "link": "https://sloan.org/programs/digital-technology/exploratory-grantmaking-in-technology",
@@ -7327,6 +10046,24 @@
 "09-15"
 ]
 },
+"slt-eval-2027": {
+"http": 200,
+"link": "https://www.aclweb.org/portal/node/14675",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2026-12-21",
+"2027-01-20",
+"2027-01-22",
+"2027-01-26",
+"2027-01-28",
+"2027-02-08",
+"2027-02-22",
+"2027-03-05",
+"2027-04-05",
+"2027-05-14"
+]
+},
 "smart-buildings-neurips-2026": {
 "http": 200,
 "link": "https://smart-buildings-2026.github.io/competition/index.html",
@@ -7334,6 +10071,16 @@
 "seen": "2026-12-17",
 "signals": [
 "2027-01-15"
+]
+},
+"smart-farm-ai-contest": {
+"http": 200,
+"link": "https://discuss.pytorch.kr/t/10723",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-15",
+"06-29"
 ]
 },
 "smcs-phd-thesis-grant": {
@@ -7392,12 +10139,46 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"sonar-research-grant": {
+"http": 200,
+"link": "https://www.sonarsource.com/research-grant/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "sony-research-award": {
 "http": 200,
 "link": "https://valorisation.sissa.it/node/785",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"sosp-student-scholarship": {
+"http": 200,
+"link": "https://sigops.org/s/conferences/sosp/2026/grant.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sosp-student-volunteer": {
+"http": 200,
+"link": "https://sigops.org/s/conferences/sosp/2026/volunteer.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-01"
+]
+},
+"spaa-student-travel-grant": {
+"http": 200,
+"link": "https://spaa.acm.org/?p=1314",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"05-22",
+"06-05",
+"open"
+]
 },
 "spar-fellow": {
 "http": 200,
@@ -7427,6 +10208,13 @@
 "open"
 ]
 },
+"speech-accessibility-project-data": {
+"http": 200,
+"link": "https://speechaccessibilityproject.beckman.illinois.edu/conduct-research-through-the-project",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "spencer-foundation-grants": {
 "http": 200,
 "link": "https://www.spencer.org/grant_types/small-research-grant",
@@ -7435,6 +10223,125 @@
 "signals": [
 "closed"
 ]
+},
+"spie-scholarships": {
+"http": 200,
+"link": "https://spie.org/membership/student-services/scholarships/application-requirements-and-criteria",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"spie-student-conference-support": {
+"http": 200,
+"link": "https://spie.org/membership/student-hub/student-conference-support",
+"reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"splash-doctoral-symposium": {
+"http": 200,
+"link": "https://2026.splashcon.org/track/splash-issta-2026-doctoral-symposium",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"splash-volunteers": {
+"http": 200,
+"link": "https://conf.researchr.org/track/issta-2026/splash-issta-2026-student-volunteers",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"07-12",
+"open"
+]
+},
+"sps-ambassador": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/index%2Ephp/newsletter/2026/02/call-nominations-sps-ambassador-program-2026",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sps-laplace-early-career-award": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/our-story/news-updates/2026/08/reminder-deadline-approaching-2026-ieee-sps-award-nominations",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"open"
+]
+},
+"sps-mime": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/community-involvement/micro-mentoring-experience-program",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"sps-sigma": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/community-involvement/signal-processing-mentorship-academy-sigma-program",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"sps-signal-processing-cup": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/community-involvement/signal-processing-cup",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"2027-01-16",
+"2027-01-21",
+"2027-02-09",
+"2027-05-21"
+]
+},
+"sps-travel-grants": {
+"http": 200,
+"link": "https://signalprocessingsociety.org/events/sps-travel-grants",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"sscs-code-a-chip": {
+"http": 200,
+"link": "https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"02-14"
+]
+},
+"sscs-predoctoral-achievement-award": {
+"http": 200,
+"link": "https://sscs.ieee.org/membership/awards/predoctoral-achievement-award/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-01",
+"10-15"
+]
+},
+"sscs-student-travel-grant": {
+"http": 200,
+"link": "https://sscs.ieee.org/?p=308",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"10-15"
+]
+},
+"ssft": {
+"http": 200,
+"link": "https://ssft-sri.github.io/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "stem-research-stipend": {
 "http": -1,
@@ -7476,6 +10383,13 @@
 "2027-08-12",
 "2027-08-15"
 ]
+},
+"sv-comp": {
+"http": 200,
+"link": "https://sv-comp.sosy-lab.org/2026/submission.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "swiss-ai-initiative": {
 "http": 200,
@@ -7592,6 +10506,28 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"telepix-winter-fellowship": {
+"http": 200,
+"link": "https://telepix.ninehire.site/jobs",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"rolling"
+]
+},
+"telluride-neuromorphic-workshop": {
+"http": 200,
+"link": "https://sites.google.com/view/telluride-2027/home",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-27",
+"2027-02-01",
+"2027-03-10",
+"2027-07-16",
+"2027-11-06"
+]
+},
 "templeton-online-funding-inquiry": {
 "http": 200,
 "link": "https://www.templeton.org/grants/grant-calendar",
@@ -7695,13 +10631,33 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"trec-participation": {
+"http": 200,
+"link": "https://trec.nist.gov/cfp.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"09-30",
+"11-16"
+]
+},
 "tri-university-research-program": {
 "http": 200,
 "link": "https://www.tri.global/news/advancing-collaborative-research-introducing-urp-30",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
+},
+"trillion-agent-hackathon": {
+"http": 200,
+"link": "https://hackathon.trillionlabs.co/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"11-06",
+"11-09",
+"closed"
+]
 },
 "trustai-rising-star": {
 "http": 200,
@@ -7753,6 +10709,20 @@
 "signals": [
 "07-05",
 "07-10"
+]
+},
+"uarch-workshop-travel-grant": {
+"http": 200,
+"link": "https://sites.google.com/view/uarchworkshop/apply",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-06",
+"03-16",
+"03-31",
+"04-15",
+"06-27",
+"06-28"
 ]
 },
 "uist-2027-ac": {
@@ -7819,9 +10789,23 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"unity-student-plan": {
+"http": 200,
+"link": "https://unity.com/products/unity-student",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "usenix-ccs-student-grants": {
 "http": 200,
 "link": "https://www.sigsac.org/ccs/CCS2026/attending/conference-grants.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"usenix-nsdi-soups-grants": {
+"http": 200,
+"link": "https://www.usenix.org/node/316563",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7849,6 +10833,13 @@
 "2027-01-10",
 "2027-06-25"
 ]
+},
+"vgtc-significant-new-researcher-awards": {
+"http": 200,
+"link": "https://tc.computer.org/vgtc/awards/vis-award-nominations/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
 },
 "vgtc-vis-dissertation-award": {
 "http": 200,
@@ -7885,9 +10876,54 @@
 "seen": "2026-12-17",
 "signals": []
 },
+"vldb-summer-school": {
+"http": 200,
+"link": "https://vldb-sc26.cs.uni.wroc.pl/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"ended",
+"rolling"
+]
+},
+"vldb-travel-support": {
+"http": 200,
+"link": "https://www.vldb.org/2026/travel-support.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-20",
+"07-12"
+]
+},
+"voicemos-challenge": {
+"http": 200,
+"link": "https://sites.google.com/view/voicemos-challenge",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"06-04",
+"08-07",
+"08-10"
+]
+},
+"voiceprivacy-challenge": {
+"http": 200,
+"link": "https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2026",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"vts-student-scholarship": {
+"http": 200,
+"link": "https://vtsociety.org/award/fellowship/ieee-vehicular-technology-society-student-scholarship-award",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "wacv-bp-scholarship": {
 "http": 200,
-"link": "https://wacv.thecvf.com/Conferences/2026/CallForBroadeningParticipation",
+"link": "https://wacv.thecvf.com/Conferences/2027/BroadeningParticipation",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -7920,6 +10956,20 @@
 "open"
 ]
 },
+"waspaa-travel": {
+"http": 200,
+"link": "https://waspaa.com/travel-grants-financial-support/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"waymo-open-dataset-challenge": {
+"http": 200,
+"link": "https://waymo.com/open/challenges/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "wellcome-discovery-awards": {
 "http": 200,
 "link": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
@@ -7939,6 +10989,22 @@
 "open"
 ]
 },
+"whpc-travel-scholarship": {
+"http": 200,
+"link": "https://rcac.purdue.edu/whpc/scholarships",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"closed"
+]
+},
+"wicv-travel-awards": {
+"http": 200,
+"link": "https://sites.google.com/view/wicv-eccv-2026/",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
 "wigraph-rising-stars": {
 "http": 200,
 "link": "https://www.wigraph.org/events/2026-call-for-rising-stars-applications/",
@@ -7954,6 +11020,13 @@
 "wikimedia-research-fund": {
 "http": 200,
 "link": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Research_%26_Technology_Fund/Wikimedia_Research_Fund",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"wimir-mentoring": {
+"http": 200,
+"link": "https://auditory.org/postings/2025/505.html",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7985,6 +11058,13 @@
 "http": 200,
 "link": "https://www.naek.or.kr/noticedetail?id=11086",
 "reach": "empty",
+"seen": "2026-12-17",
+"signals": []
+},
+"wooricon": {
+"http": 200,
+"link": "https://cse.snu.ac.kr/community/notice/25410",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -8035,6 +11115,15 @@
 "2027-02-14"
 ]
 },
+"xiaoml-tinyml-kits": {
+"http": 200,
+"link": "https://harvard-edge.github.io/cs249r_book_dev/newsletter/posts/2026/2026-02-03_calling-for-kit-applications-xiaoml-for-applied-ai-engineering.html",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": [
+"03-15"
+]
+},
 "xlab-summer-fellowship": {
 "http": 200,
 "link": "https://xrisk.uchicago.edu/fellowship.html",
@@ -8057,6 +11146,13 @@
 "y-kast": {
 "http": 200,
 "link": "https://www.kast.or.kr/kr/support/ykast.php",
+"reach": "ok",
+"seen": "2026-12-17",
+"signals": []
+},
+"yfrsw": {
+"http": 200,
+"link": "https://sites.google.com/view/yfrsw-2026/abstract-submission",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []

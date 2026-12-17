@@ -27,7 +27,7 @@ python3 -m opps check && python3 -m unittest -q
 | `kind` | `credits` `compute` `software` `grant` `fellowship` `award` `competition` `travel` `early-career` `school` `service` |
 | `gives`, `worth` | 받는 것을 한 줄로. `worth`는 한 사람이나 한 팀이 받을 수 있는 가장 큰 값을 `USD 50000`처럼. 기간이 적혀 있으면 모두 더하고 없으면 1년치. 대회는 1등 상금. 전체 예산만 나와 있으면 비운다 |
 | `who`, `who_note` | `undergrad` `masters` `phd` `postdoc` `faculty` `lab` `anyone`과 자세한 조건 |
-| `korea` | 한국에서 낼 수 있나: `yes` `no` `unclear` |
+| `korea` | 한국에서 낼 수 있나: `yes` `no` `unclear`. 국제 학회와 학술단체가 주는 것은 공식 페이지에 나라 제한이 없으면 `yes` |
 | `submitter` | 누가 내나: `self` `advisor` `department` `institution` `other` |
 | `status` | `open` `rolling`(상시) `upcoming`(공고 전) `closed-recurs`(다음 회차 있음) `paused` `ended` `unknown` |
 | `deadline`, `deadline_kind` | 공고에 적힌 마감만. 시각과 시간대를 알면 `2026-12-20T23:59:00-12:00`. 어디서 봤는지는 `official`이나 `list`(다른 목록) |
@@ -35,5 +35,6 @@ python3 -m opps check && python3 -m unittest -q
 | `effort` | `low` 양식 한 장, `medium` 글 1~3쪽, `high` 제안서나 결과물 |
 | `source`, `checked`, `recheck` | `official` `list` `secondary` `search-only`, 확인한 날, 마감을 다시 봐야 하는지 |
 | `grade` | AI 연구실에서의 쓸모. `a` 먼저 볼 것, `b` 볼 만한 것, 나머지는 빈칸. 한 분야(NLP, AI safety, 비전 등)에만 맞는 것은 좋아도 `b`까지다 |
-| `topic`, `domestic` | AI safety·거버넌스면 `safety`. 주는 곳이 국내 기관이면 `true` |
+| `fields` | 한 분야에만 맞는 것이면 그 분야. `nlp` `vision` `speech` `robotics` `systems`(ML 시스템·하드웨어·HPC) `security` `software`(데이터베이스·네트워크·소프트웨어) `hci` `science`(의료·과학) `safety`. 분야를 안 가리면 빈 목록 |
+| `domestic` | 주는 곳이 국내 기관이면 `true` |
 | `refs` | 다른 목록의 같은 항목. 스크립트가 채운다 |

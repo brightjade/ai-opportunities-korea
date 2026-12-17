@@ -35,6 +35,7 @@
           <fieldset id="box-when"><legend>신청 시기</legend><div id="f-when"></div></fieldset>
         </div>
         <fieldset><legend>종류 (여러 개 가능)</legend><div id="f-kind"></div></fieldset>
+        <fieldset><legend>분야 (여러 개 가능)</legend><div id="f-field"></div></fieldset>
         <fieldset><legend>조건</legend><div id="f-only"></div></fieldset>
       </div>
     </aside>
@@ -89,6 +90,7 @@
 {
 const REPO = /*REPO*/;
 const KIND = {credits:["크레딧","a"],compute:["GPU·계산 자원","a"],software:["무료 도구","a"],grant:["연구비","b"],fellowship:["펠로우십·장학금","b"],award:["상","c"],competition:["대회","c"],travel:["학회 여비·봉사","d"],["early-career"]:["신진 연구자 행사","d"],school:["여름학교·교육","d"],service:["심사·운영 역할","e"]};
+const FIELD = {nlp:"NLP",vision:"비전·그래픽스",speech:"음성·오디오",robotics:"로봇",systems:"시스템·하드웨어",security:"보안",software:"DB·네트워크·SW",hci:"HCI",science:"의료·과학",safety:"AI safety",any:"분야 안 가림"};
 const NOAMT = {credits:"크레딧",compute:"GPU 시간",software:"무료 이용",grant:"금액 미정",fellowship:"금액 미정",award:"수상",competition:"상금 확인",travel:"여비·등록비",["early-career"]:"행사 참가",school:"교육",service:"경력"};
 const WHO = [["undergrad","학부"],["masters","석사"],["phd","박사"],["postdoc","포닥"],["faculty","교수"]];
 const WHEN = [["now","지금 신청 가능"],["next","다음 회차"],["shut","불확실·끝남"],["all","모두"]];
@@ -100,7 +102,6 @@ const ONLY = [
   ["self","본인이 직접 신청",r => r.submitter === "self"],
   ["low","준비 가벼운 것",r => r.effort === "low"],
   ["big","1,000만 원 이상",r => r.krw >= 1e7],
-  ["safety","AI safety·거버넌스",r => r.topic === "safety"],
   ["domestic","국내 기관",r => r.domestic],
   ["abroad","해외 기관",r => !r.domestic],
   ["official","공식 페이지로 확인",r => r.source === "official" && !r.recheck],
@@ -156,7 +157,8 @@ for (const r of D) {
   const first = r.slots.map(x => x.key).sort()[0];
   r.next = r.end && !r.past ? r.day : first ? Date.UTC(+first.slice(0, 4), +first.slice(5) - 1, 28) : FAR;
   r.for = w => r.who.includes(w) || r.who.includes("anyone") || w === "faculty" && r.who.includes("lab");
-  r.text = [r.name, r.org, r.gives, r.who_note, r.note, KIND[r.kind][0]].join(" ").toLowerCase();
+  r.text = [r.name, r.org, r.gives, r.who_note, r.note, KIND[r.kind][0], ...r.fields.map(f => FIELD[f])].join(" ").toLowerCase();
+  if (!r.fields.length) r.fields = ["any"];
   r.score = {a: 1000, b: 500}[r.grade] || 0;
   r.score += {now: 30, next: 8, shut: -30}[r.state] + {yes: 12, unclear: 0, no: -60}[r.korea]
     + {low: 8, medium: 4, high: 0}[r.effort] + (r.submitter === "self" ? 4 : 0)
@@ -174,6 +176,7 @@ const F = {
   who: ids(WHO).includes(old.who) ? old.who : "",
   when: ids(WHEN).includes(old.when) ? old.when : "now",
   kind: (old.kind || []).filter(k => KIND[k]),
+  field: (old.field || (old.only || []).filter(k => k === "safety")).filter(k => FIELD[k]),
   only: (old.only || []).filter(k => ids(ONLY).includes(k)),
   no: old.no === true || old.kr === false,
   sort: ids(SORT).includes(old.sort) ? old.sort : "rec"};
@@ -216,7 +219,7 @@ function item(r, slot) {
   const whos = WHO.map(([k, t]) => `<i${r.for(k) ? ' class="y"' : ""}>${t}</i>`).join("");
   const eligible = WHO.filter(([k]) => r.for(k)).map(x => x[1]).join(", ");
   return `<li class="item${m === -1 ? " off" : ""}" data-id="${esc(r.id)}"><div class="main">
-<div class="kind fam-${KIND[r.kind][1]}"><span class="sw"></span><b>${KIND[r.kind][0]}</b><span>${esc(r.org)}</span></div>
+<div class="kind fam-${KIND[r.kind][1]}"><span class="sw"></span><b>${KIND[r.kind][0]}</b><span>${esc(r.org)}</span>${r.fields[0] === "any" ? "" : r.fields.map(f => `<em>${FIELD[f]}</em>`).join("")}</div>
 <div class="name">${url ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}${r.grade === "a" ? `<span class="rh-pill rh-pill--accent">추천</span>` : ""}</div>
 <div class="gives">${esc(r.gives)}</div>${r.who_note ? `<div class="cond">${esc(r.who_note)}</div>` : ""}
 <div class="marks"><span class="who" role="img" aria-label="대상: ${eligible}">${whos}</span><span class="load"><u aria-hidden="true">${[1, 2, 3].map(i => `<i${i <= n ? ' class="y"' : ""}></i>`).join("")}</u>${label}</span>${pills.join("")}<span class="acts"><button class="link" type="button" data-act="more" aria-expanded="false">자세히</button><button class="link" type="button" data-act="hide">${m === -1 ? "다시 보이기" : "숨기기"}</button></span></div>
@@ -243,6 +246,7 @@ function pass(r, q, skip) {
   return (skip === "who" || !F.who || r.for(F.who))
     && (view() === "year" ? r.slots.length > 0 : skip === "when" || F.when === "all" || r.state === F.when)
     && (skip === "kind" || !F.kind.length || F.kind.includes(r.kind))
+    && (skip === "field" || !F.field.length || r.fields.some(f => F.field.includes(f)))
     && F.only.every(k => k === skip || ONLY.find(o => o[0] === k)[2](r))
     && (F.no || r.korea !== "no") && mark[r.id] !== -1 && q.every(w => r.text.includes(w));
 }
@@ -263,6 +267,7 @@ function draw() {
   $("f-who").innerHTML = [["", "전체"], ...WHO].map(([k, t]) => `<button type="button" data-g="who" data-k="${k}" aria-pressed="${F.who === k}">${t}</button>`).join("");
   $("f-when").innerHTML = WHEN.map(([k, t]) => opt("when", k, t, count("when", r => k === "all" || r.state === k), F.when === k)).join("");
   $("f-kind").innerHTML = Object.entries(KIND).map(([k, [t, c]]) => opt("kind", k, t, count("kind", r => r.kind === k), F.kind.includes(k), c)).join("");
+  $("f-field").innerHTML = Object.entries(FIELD).map(([k, t]) => opt("field", k, t, count("field", r => r.fields.includes(k)), F.field.includes(k))).join("");
   $("f-only").innerHTML = ONLY.map(([k, t, f]) => opt("only", k, t, count(k, f), F.only.includes(k))).join("") + opt("no", "", "한국에서 안 되는 것도 보기", null, F.no);
   $("f-sort").innerHTML = SORT.map(([k, t]) => `<button type="button" data-g="sort" data-k="${k}" aria-pressed="${F.sort === k}">${t}</button>`).join("");
   $("n-saved").textContent = D.filter(r => mark[r.id] === 1).length || "";
@@ -273,6 +278,7 @@ function draw() {
   if (F.who) chip("who", "", WHO.find(x => x[0] === F.who)[1]);
   if (v !== "year" && F.when !== "all") chip("when", "all", WHEN.find(x => x[0] === F.when)[1]);
   F.kind.forEach(k => chip("kind", k, KIND[k][0]));
+  F.field.forEach(k => chip("field", k, FIELD[k]));
   F.only.forEach(k => chip("only", k, ONLY.find(o => o[0] === k)[1]));
   if (F.no) chip("no", "", "한국에서 안 되는 것 포함");
   const hid = D.filter(r => mark[r.id] === -1).length;
@@ -305,13 +311,13 @@ function draw() {
 function set(g, k) {
   if (g === "who" || g === "sort") F[g] = k;
   else if (g === "when") F.when = k;
-  else if (g === "kind" || g === "only") {
+  else if (g === "kind" || g === "only" || g === "field") {
     F[g] = F[g].includes(k) ? F[g].filter(x => x !== k) : [...F[g], k];
     if (k === "domestic" || k === "abroad") F.only = F.only.filter(x => x === k || x !== "domestic" && x !== "abroad");
   } else if (g === "no") F.no = !F.no;
   else if (g === "unhide") { for (const id in mark) if (mark[id] === -1) delete mark[id]; save("opportunities-marks", mark); }
-  else if (g === "wide") Object.assign(F, {who: "", when: "all", kind: [], only: [], no: true});
-  else if (g === "reset") { Object.assign(F, {who: "", when: "now", kind: [], only: [], no: false}); $("f-q").value = ""; }
+  else if (g === "wide") Object.assign(F, {who: "", when: "all", kind: [], field: [], only: [], no: true});
+  else if (g === "reset") { Object.assign(F, {who: "", when: "now", kind: [], field: [], only: [], no: false}); $("f-q").value = ""; }
   shown = PAGE;
   draw();
 }

@@ -6,11 +6,14 @@ from . import data, sources, watch
 
 DULL = set("the of for and in to a an on at by with program programme programs fellowship fellowships grant grants award awards "
            "research ai fund funding credits credit phd postdoctoral call calls foundation institute school summer winter international annual "
-           "2025 2026 2027 2028".split())
+           "challenge challenges contest competition hackathon korea 2025 2026 2027 2028".split())
 DULL_KR = re.compile(r"20\d\d\s?년?도?|제?\s?\d+\s?(?:기|회|차|학기|월)|학년도|신규|지원대상|과제|공모전|공모|공고|모집|선발|선정|신청|접수|안내|추천|사업|지원|참여자|프로그램|장학생|장학금|통합|연구자|및|[^가-힣a-zA-Z]")
 
 
-NOTICES = ("iris", "nipa", "snu")  # 공고 한 건이 한 줄이라 프로그램과 이어 두지 않는다
+# 여러 곳의 글이 모이는 게시판이라, 같은 주소라고 같은 프로그램은 아니다
+BOARDS = ("docs.google.com", "github.com", "forms.gle", "discuss.pytorch.kr", "linkareer.com", "www.all-con.co.kr", "all-con.co.kr", "cse.snu.ac.kr", "dacon.io", "daker.ai",
+          "conf.researchr.org", "eiec.kdi.re.kr", "syu.ac.kr", "kaggle.com")
+NOTICES = ("iris", "nipa", "snu", "pytorchkr", "contest")  # 공고 한 건이 한 줄이라 프로그램과 이어 두지 않는다
 
 
 def words(name):
@@ -24,7 +27,10 @@ def pairs(name):
 
 def place(url):
     p = urlsplit(url or "")
-    return re.sub(r"^www\.", "", p.netloc.lower()), re.sub(r"/(?:en|index\.html?)$", "", p.path.rstrip("/").lower())
+    # 게시판은 글 번호가 물음표 뒤에 있으니 남기고, 광고용 꼬리표만 뗀다
+    query = "&".join(sorted(q for q in p.query.split("&") if q and not re.match(r"utm_|ref=|page=", q)))
+    path = re.sub(r"/(?:en|index\.html?)$", "", p.path.rstrip("/").lower())
+    return re.sub(r"^www\.", "", p.netloc.lower()), path + ("?" + query if query else "")
 
 
 def likeness(name, url, other_name, other_url):
@@ -33,7 +39,7 @@ def likeness(name, url, other_name, other_url):
     a, b = words(name), words(other_name)
     common, every = a & b, a | b
     score = len(common) / len(every) if every else 0
-    same_host = here[0] == there[0] != "" and here[0] not in ("docs.google.com", "github.com", "forms.gle")
+    same_host = here[0] == there[0] != "" and here[0] not in BOARDS
     if here == there and len(here[1]) > 1:
         return 2 + score
     if same_host and (score >= .34 or a and a <= b or b and b <= a):
@@ -101,7 +107,7 @@ def sync(rows, leads, queue, told):
         for t in things:
             r = match(t, rows)
             if r is None:
-                if not t["abroad"] and t["key"] not in known and not (data.is_past(t["deadline"]) and src in ("nipa", "aisafety", "arf")):
+                if not t["abroad"] and t["key"] not in known and not (data.is_past(t["deadline"]) and src in ("nipa", "aisafety", "arf", "contest")):
                     leads.append({**{k: t[k] for k in ("key", "name", "org", "url", "about", "deadline")}, "found": data.today().isoformat(), "state": "new", "why": ""})
                     known.add(t["key"])
                     fresh += 1

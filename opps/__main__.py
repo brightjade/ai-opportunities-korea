@@ -10,13 +10,14 @@
   add <파일.jsonl>               새로 더한다. lead에 후보 열쇠를 적는다
   same <후보 열쇠> <id>          후보가 이미 있는 프로그램이면 둘을 잇는다
   skip <후보 열쇠...> -- <까닭>  후보를 넣지 않기로 한다
+  venues [분야 | 주소...]        학회 누리집에서 새 여비·봉사·컨소시엄 안내를 찾는다
   check                          데이터를 검사한다
   build                          site/index.html을 만든다
 """
 import json
 import sys
 
-from . import build, data, review, update, watch
+from . import build, data, review, update, venues, watch
 
 
 def value(text):
@@ -59,6 +60,9 @@ def main(argv):
     elif command == "skip" and "--" in args:
         cut = args.index("--")
         review.skip(args[:cut], " ".join(args[cut + 1:]))
+    elif command == "venues":
+        web_args = [a for a in args if a.startswith("http")]
+        print(venues.run(args[0] if args and not web_args else None, web_args))
     elif command == "check":
         wrong = data.problems(data.load())
         print("\n".join(wrong) or "문제 없음")

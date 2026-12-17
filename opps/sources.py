@@ -19,6 +19,8 @@ CREDITS = {
     "vitercik": ("Vitercik Group awards list", "https://vitercik.github.io/awards/", "이름과 주소만 참고"),
     "iris": ("범부처통합연구지원시스템(IRIS)", "https://www.iris.go.kr/", "공고 제목과 주소"),
     "nipa": ("정보통신산업진흥원 사업공고", "https://www.nipa.kr/home/2-2", "공고 제목과 주소"),
+    "pytorchkr": ("PyTorch 한국 사용자 모임 행사 게시판", "https://discuss.pytorch.kr/c/promotion/12", "글 제목과 주소"),
+    "contest": ("IT·AI 공모전 주간 모음", "https://github.com/ysl-bots/Contest-Subscribe-IT", "대회 이름과 주소"),
     "snu": ("서울대 컴퓨터공학부 공지", "https://cse.snu.ac.kr/community/notice", "공지 제목과 주소"),
 }
 ISO = re.compile(r"20\d\d-\d\d-\d\d")
@@ -136,4 +138,39 @@ def snu():
     return list({i["key"]: i for i in out}.values())
 
 
-ALL = {"aisafety": aisafety, "arf": arf, "grants": grants, "mlss": mlss, "vitercik": vitercik, "iris": iris, "nipa": nipa, "snu": snu}
+CONTEST = re.compile(r"경진|챌린지|challenge|공모|해커톤|hackathon|대회|장학|펠로", re.I)
+CONTEST_NO = re.compile(r"교육생|부트캠프|취업|창업|새싹|캠퍼스|아이디어 공모|숏폼|영상 공모|콘텐츠|월간 해커톤|채용|튜터|마감 AI|모아봤|밋업|meetup|청소년|고등학생", re.I)
+
+
+def pytorchkr():
+    """데이콘 대회가 거의 다 올라온다."""
+    out = []
+    for page in (0, 1):
+        status, _, text = web.get(f"https://discuss.pytorch.kr/c/promotion/12.json?page={page}")
+        for d in json.loads(need(status, text, "pytorchkr"))["topic_list"]["topics"]:
+            title = d["title"]
+            out.append(item("pytorchkr", d["id"], title, f"https://discuss.pytorch.kr/t/{d['id']}", "", d["created_at"][:10],
+                            abroad=not CONTEST.search(title) or bool(CONTEST_NO.search(title))))
+    return list({i["key"]: i for i in out}.values())
+
+
+def won(text):
+    """"총 1,700만원; 대상 500만 원" 같은 글에서 가장 큰 금액(만 원)을 준다."""
+    unit = {"억": 10000, "천만": 1000, "백만": 100, "만": 1}
+    found = [float(n) * unit[u] for n, u in re.findall(r"(\d+(?:\.\d+)?)\s*(억|천만|백만|만)", text.replace(",", ""))]
+    return max(found + [float(n) / 1e4 for n in re.findall(r"(\d{7,})\s*원", text.replace(",", ""))], default=0)
+
+
+def contest():
+    """상금이 1,000만 원을 넘는 AI·데이터 대회만 본다."""
+    status, _, text = web.get("https://api.github.com/repos/ysl-bots/Contest-Subscribe-IT/issues?state=all&per_page=3")
+    out = []
+    for issue in json.loads(need(status, text, "contest")):
+        for m in re.finditer(r"### \[(.*?)\]\((\S+?)\)\n\*\*마감\*\* (\S+).*?\*\*주최\*\* (.*?) ·.*?\n(.*?)(?=\n### |\n## |\Z)", issue["body"] or "", re.S):
+            prize = re.search(r"상금: (.*)", m[5])
+            wanted = prize and won(prize[1]) >= 1000 and re.search(r"AI|인공지능|데이터|로봇|보안|반도체|SW|알고리즘|영상|음성", m[1], re.I) and not CONTEST_NO.search(m[1] + m[5])
+            out.append(item("contest", m[2], m[1].replace("\\|", "|"), m[2], m[4], prize[1] if prize else "", m[3], None, not wanted))
+    return list({i["key"]: i for i in out}.values())
+
+
+ALL = {"aisafety": aisafety, "arf": arf, "grants": grants, "mlss": mlss, "vitercik": vitercik, "iris": iris, "nipa": nipa, "snu": snu, "pytorchkr": pytorchkr, "contest": contest}

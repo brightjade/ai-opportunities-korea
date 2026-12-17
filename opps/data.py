@@ -13,7 +13,7 @@ TOLD = ROOT / "state/told.json"
 
 KST = dt.timezone(dt.timedelta(hours=9))
 # 받는 금액을 크기순으로 세우려고 쓰는 어림 환율(원, 2026-12-17 기준)
-KRW = {"KRW": 1, "USD": 1354, "EUR": 1448, "GBP": 1728, "CHF": 1552, "CAD": 936, "SGD": 1039, "HKD": 173, "CNY": 202, "JPY": 8.35}
+KRW = {"KRW": 1, "USD": 1354, "EUR": 1448, "GBP": 1728, "CHF": 1552, "CAD": 936, "SGD": 1039, "HKD": 173, "CNY": 202, "JPY": 8.35, "AUD": 866}
 ENUM = {
     "kind": ("credits", "compute", "software", "grant", "fellowship", "award", "early-career", "travel", "school", "competition", "service"),
     "korea": ("yes", "no", "unclear"),
@@ -24,14 +24,14 @@ ENUM = {
     "effort": ("low", "medium", "high"),
     "source": ("official", "list", "secondary", "search-only"),
     "grade": ("a", "b", ""),
-    "topic": ("safety", ""),
 }
+FIELDS = ("nlp", "vision", "speech", "robotics", "systems", "security", "software", "hci", "science", "safety")
 WHO = ("undergrad", "masters", "phd", "postdoc", "faculty", "lab", "anyone")
 DEFAULTS = {
     "id": "", "name": "", "org": "", "kind": "", "gives": "", "worth": "", "who": [], "who_note": "", "korea": "unclear",
     "submitter": "other", "status": "unknown", "deadline": None, "deadline_kind": "none", "opens": "", "cadence": "unknown",
     "typical_months": [], "last_cycle": "", "effort": "medium", "note": "", "link": "", "source": "secondary", "recheck": False,
-    "checked": "", "grade": "", "topic": "", "domestic": False, "refs": {},
+    "checked": "", "grade": "", "fields": [], "domestic": False, "refs": {},
 }
 WORTH = re.compile(rf"({'|'.join(KRW)}) (\d+)")
 DEADLINE = re.compile(r"\d{4}-\d\d-\d\d(T\d\d:\d\d(:\d\d)?([+-]\d\d:\d\d|Z))?")
@@ -102,6 +102,8 @@ def problems(rows):
         out += [f"{where}: {k}가 비었음" for k in ("name", "org", "gives", "who", "checked") if not r[k]]
         if not set(r["who"]) <= set(WHO):
             out.append(f"{where}: who={r['who']}")
+        if not set(r["fields"]) <= set(FIELDS):
+            out.append(f"{where}: fields={r['fields']}")
         if not all(isinstance(m, int) and 1 <= m <= 12 for m in r["typical_months"]):
             out.append(f"{where}: typical_months={r['typical_months']}")
         if r["deadline"] and not DEADLINE.fullmatch(r["deadline"]):
