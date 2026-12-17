@@ -21,7 +21,8 @@ def words(name):
 
 
 def pairs(name):
-    s = DULL_KR.sub("", name).lower()
+    s = re.sub(r"[a-z]+", lambda m: "" if m[0] in DULL else m[0], name.lower())
+    s = DULL_KR.sub("", s)
     return {s[i:i + 2] for i in range(len(s) - 1)} if len(re.findall("[가-힣]", s)) >= 2 else set()
 
 

@@ -70,7 +70,7 @@ class Match(unittest.TestCase):
         self.assertFalse(self.same("IBM PhD Fellowship", "Google PhD Fellowship"))
         self.assertFalse(self.same("국가슈퍼컴퓨터 6호기 한강 R&D혁신 창의연구", "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D 사업모델)"))
         self.assertFalse(self.same("A", "B", "https://docs.google.com/x", "https://docs.google.com/y"))
-        self.assertFalse(self.same("금융 AI Challenge", "DEEPX NPU Physical AI Challenge 2027", "https://discuss.pytorch.kr/t/1", "https://discuss.pytorch.kr/t/2"))
+        self.assertFalse(self.same("금융 AI Challenge", "[경진대회] DEEPX NPU Physical AI Challenge 2027 (~27.1.8(금) 접수기한) - 4천만원 시상(18개팀)", "https://discuss.pytorch.kr/t/1", "https://discuss.pytorch.kr/t/2"))
         self.assertFalse(self.same("가나 대회", "다라 장학금", "https://a.kr/view.do?id=1", "https://a.kr/view.do?id=2"))
         self.assertTrue(self.same("가나 대회", "다라", "https://a.kr/view.do?id=1", "https://a.kr/view.do?id=1&utm_source=x"))
 

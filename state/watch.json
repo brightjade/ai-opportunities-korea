@@ -3202,13 +3202,6 @@
 "ended"
 ]
 },
-"financial-ai-challenge": {
-"http": 200,
-"link": "https://discuss.pytorch.kr/t/2026-ai-challenge-9-7/11232",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
-},
 "fire-shared-tasks": {
 "http": 200,
 "link": "https://easychair.org/cfp/FIRE2026",
@@ -3492,20 +3485,6 @@
 "signals": [
 "open",
 "rolling"
-]
-},
-"gks-graduate": {
-"http": 200,
-"link": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"02-02",
-"03-03",
-"06-04",
-"09-02",
-"11-03",
-"12-04"
 ]
 },
 "global-challenges-project": {
@@ -5618,17 +5597,6 @@
 "seen": "2026-12-17",
 "signals": []
 },
-"k-ai-manufacturing-data-contest": {
-"http": 200,
-"link": "https://www.all-con.co.kr/view/contest/541637",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"08-24",
-"09-17",
-"closed"
-]
-},
 "k-health-data-contest": {
 "http": 200,
 "link": "https://daker.ai/public/hackathons/2026-k-health-unreleased-data-utilization-competit",
@@ -5695,19 +5663,6 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
-},
-"kasa-space-hackathon": {
-"http": 200,
-"link": "https://thinkyou.co.kr/extAct/66741/",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"11-25",
-"2026-12-24",
-"2026-12-28",
-"2026-12-31",
-"2027-01-19"
-]
 },
 "kast-rising-scientist": {
 "http": 200,
@@ -5913,15 +5868,6 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
-},
-"kisti-data-ai-analysis-contest": {
-"http": 200,
-"link": "https://www.all-con.co.kr/view/contest/541185",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"closed"
-]
 },
 "kisti-hangang-creative-grand": {
 "http": 200,
@@ -7553,15 +7499,6 @@
 "seen": "2026-12-17",
 "signals": []
 },
-"npark-satellite-ai": {
-"http": 200,
-"link": "https://www.all-con.co.kr/view/contest/540817",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"closed"
-]
-},
 "npj-digital-medicine-editorial-fellowship": {
 "http": 200,
 "link": "https://www.nature.com/npjdigitalmed/editorial-fellowship",
@@ -8240,16 +8177,6 @@
 "reach": "robots",
 "seen": "2026-12-17",
 "signals": []
-},
-"postech-oibc-contest": {
-"http": 200,
-"link": "https://linkareer.com/activity/353328",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"ended",
-"open"
-]
 },
 "preference-model-fellowship": {
 "http": 200,
@@ -9553,13 +9480,6 @@
 "2027-03-31"
 ]
 },
-"scpc-ai-challenge": {
-"http": 200,
-"link": "https://discuss.pytorch.kr/t/2026-samsung-collegiate-programming-challenge-ai-7-5/10656",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
-},
 "seacrowd-apprentice-2027": {
 "http": 200,
 "link": "https://seacrowd.org/apprenticeship.html",
@@ -10087,16 +10007,6 @@
 "seen": "2026-12-17",
 "signals": [
 "2027-01-15"
-]
-},
-"smart-farm-ai-contest": {
-"http": 200,
-"link": "https://discuss.pytorch.kr/t/10723",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": [
-"06-15",
-"06-29"
 ]
 },
 "smcs-phd-thesis-grant": {

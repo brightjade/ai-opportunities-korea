@@ -1,5 +1,6 @@
 """프로그램 페이지에서 마감과 접수 상태에 관한 문구만 뽑아 두고, 지난번과 달라졌는지 본다."""
 import re
+from urllib.parse import urlsplit
 
 from . import data, web
 
@@ -22,6 +23,10 @@ STATES = [
 ]
 STATES = [(name, re.compile(pattern, re.I)) for name, pattern in STATES]
 AROUND = 110
+
+
+# 다른 대회 날짜가 옆에 같이 뜨거나 접속한 나라에 따라 다른 글이 오는 곳. 늘 바뀐 것처럼 보여서 보지 않는다
+NOISY = ("linkareer.com", "all-con.co.kr", "thinkyou.co.kr", "wevity.com", "discuss.pytorch.kr", "studyinkorea.go.kr")
 
 
 def day(kind, groups):
@@ -87,7 +92,7 @@ def run(rows):
     """모든 프로그램 페이지를 받아 지문을 새로 쓰고, {id: [변화]}를 준다."""
     today = data.today()
     state = data.read_json(data.WATCH)
-    rows = [r for r in rows if r["link"] and r["status"] != "ended"]
+    rows = [r for r in rows if r["link"] and r["status"] != "ended" and not urlsplit(r["link"]).netloc.endswith(NOISY)]
     pages = web.fetch_all([r["link"] for r in rows])
     changes = {}
     for r in rows:
