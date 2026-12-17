@@ -11,6 +11,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 
 AGENT = "opportunity-list-checker/1.0"
 PAUSE = 1.5
+RETRY = 5
 LIMIT = 4_000_000
 
 
@@ -21,8 +22,18 @@ def ascii_url(url):
 
 
 def get(url, timeout=25):
-    """(상태, 마지막 주소, 본문 글자)를 준다. 접속 자체가 안 되면 상태가 0이다."""
-    request = urllib.request.Request(ascii_url(url), headers={"User-Agent": AGENT, "Accept": "text/html,application/json,*/*"})
+    """(상태, 마지막 주소, 본문 글자)를 준다. 접속 자체가 안 되면 상태가 0이다. 잠깐 막힌 것이면 한 번 더 부른다."""
+    got = once(url, timeout)
+    if got[0] in (0, 429, 500, 502, 503, 504):
+        time.sleep(RETRY)
+        got = once(url, timeout)
+    return got
+
+
+def once(url, timeout):
+    # 언어를 정해 두지 않으면 접속한 나라에 따라 다른 글이 와서 바뀐 것처럼 보인다
+    headers = {"User-Agent": AGENT, "Accept": "text/html,application/json,*/*", "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8"}
+    request = urllib.request.Request(ascii_url(url), headers=headers)
     try:
         with urllib.request.urlopen(request, timeout=timeout) as r:
             body, charset = r.read(LIMIT), r.headers.get_content_charset()

@@ -948,7 +948,6 @@
 "asian-deans-forum-rising-stars": {
 "http": 200,
 "link": "https://risingstarsasia.org/guidelines.php",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -968,7 +967,6 @@
 "asterisk-ai-development-essay": {
 "http": 200,
 "link": "https://indevelopmentmag.substack.com/p/how-will-ai-affect-developing-countries",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1250,7 +1248,7 @@
 "bytedance-scholarship": {
 "http": 200,
 "link": "https://scholarship.bytedance.com/en",
-"missed": 1,
+"missed": 2,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1390,7 +1388,6 @@
 "chen-science-prize": {
 "http": 200,
 "link": "https://chen.secure-platform.com/a/solicitations/198/home",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -1483,9 +1480,7 @@
 "seen": "2026-12-17",
 "signals": [
 "09-01",
-"09-12",
-"closed",
-"rolling"
+"09-12"
 ]
 },
 "claude-for-open-source": {
@@ -1638,9 +1633,9 @@
 "signals": []
 },
 "coefficient-giving-tais": {
-"http": -1,
+"http": 200,
 "link": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
-"reach": "robots",
+"reach": "ok",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -1800,7 +1795,6 @@
 "cover-dissertation-award": {
 "http": 200,
 "link": "https://www.itsoc.org/honors/cover-award",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1821,6 +1815,7 @@
 "cra-early-career-awards": {
 "http": 200,
 "link": "https://cra.org/crn/2026/11/nominations-open-for-2027-cra-early-career-awards/",
+"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -1829,9 +1824,9 @@
 ]
 },
 "cra-trustworthy-ai-fellowship": {
-"http": 200,
+"http": -1,
 "link": "https://cra.jotform.com/260906639895171",
-"reach": "ok",
+"reach": "robots",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -2652,12 +2647,7 @@
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
-"02-02",
-"03-03",
-"06-04",
-"09-02",
-"11-03",
-"12-04"
+"closed"
 ]
 },
 "global-challenges-project": {
@@ -2672,7 +2662,6 @@
 "global-undergraduate-awards": {
 "http": 200,
 "link": "https://undergraduateawards.com/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -2738,10 +2727,7 @@
 "link": "https://research.google.com/colaboratory/faq.html",
 "reach": "ok",
 "seen": "2026-12-17",
-"signals": [
-"closed",
-"ended"
-]
+"signals": []
 },
 "google-conference-scholarships": {
 "http": 200,
@@ -4033,7 +4019,9 @@
 "link": "https://vsrp.kaust.edu.sa",
 "reach": "ok",
 "seen": "2026-12-17",
-"signals": []
+"signals": [
+"rolling"
+]
 },
 "kcvs-sanguk-lee-prize": {
 "http": 200,
@@ -4134,7 +4122,6 @@
 "kisti-beginner": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/cbsyj/cbsyjsg",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -4142,7 +4129,6 @@
 "kisti-hangang-creative-grand": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1426",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4156,7 +4142,6 @@
 "kisti-hangang-exploratory": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1423",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -4167,7 +4152,6 @@
 "kisti-neuron": {
 "http": 200,
 "link": "https://www.ksc.re.kr/jwsc/hsjw/hsjwsc/view/1421",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5127,7 +5111,6 @@
 "msit-ai-digital-paper": {
 "http": 200,
 "link": "https://www.theteams.kr/activities/page/327842/lc",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -5788,9 +5771,9 @@
 "signals": []
 },
 "optimization-grand-challenge": {
-"http": 403,
+"http": 200,
 "link": "https://optichallenge.com/",
-"reach": "blocked",
+"reach": "empty",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -6029,7 +6012,6 @@
 "posco-overseas-phd": {
 "http": 200,
 "link": "https://futurechosun.com/archives/146718",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -6629,7 +6611,7 @@
 "school-cn3ss": {
 "http": 200,
 "link": "https://www.ulster.ac.uk/conference/isrc-cn3-summer-school",
-"missed": 1,
+"missed": 2,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -7034,7 +7016,6 @@
 "school-viamadrid": {
 "http": 200,
 "link": "https://viamadrid.csic.es/",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": [
@@ -7108,9 +7089,9 @@
 "signals": []
 },
 "sema-savings": {
-"http": 200,
+"http": -1,
 "link": "https://www.sema.or.kr/sema/main/contents.do?menuNo=200464",
-"reach": "ok",
+"reach": "robots",
 "seen": "2026-12-17",
 "signals": []
 },
@@ -7557,9 +7538,7 @@
 "link": "https://luma.com/hqixba96",
 "reach": "ok",
 "seen": "2026-12-17",
-"signals": [
-"closed"
-]
+"signals": []
 },
 "talent-award-korea": {
 "http": 200,
@@ -7738,7 +7717,6 @@
 "tri-university-research-program": {
 "http": 200,
 "link": "https://www.tri.global/news/advancing-collaborative-research-introducing-urp-30",
-"missed": 1,
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
