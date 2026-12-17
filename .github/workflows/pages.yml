@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: "3.13"
       - run: python3 -m unittest -q
-      - run: python3 -m opps build && mkdir -p public && cp site/index.html public/
+      - run: python3 -m opps build && mkdir -p public && cp site/index.html site/preview.png public/
         env:
           REPO_URL: ${{ github.server_url }}/${{ github.repository }}
       - uses: actions/configure-pages@v5

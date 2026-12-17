@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <title>AI 연구 지원 프로그램</title>
 <meta name="claude:search" content="AI 대학원 연구실이 쓸 수 있는 외부 지원 프로그램 목록. API·GPU 크레딧, 연구비, 펠로우십, 상, 학회 여비, 여름학교, 대회를 지위·신청 시기·종류·조건으로 거르고 추천·마감·금액·준비량으로 정렬한다. 별표로 골라 두고 월별 연간 일정도 본다. 기회 목록, 공모 달력, funding tracker.">
+<meta name="description" content="한국에서 낼 수 있는 AI 연구 지원을 모았다. API·GPU 크레딧, 연구비, 펠로우십, 장학금, 상, 학회 여비, 대회를 지위와 마감으로 거른다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="한국 AI 연구자를 위한 지원 프로그램">
+<meta property="og:description" content="API·GPU 크레딧, 연구비, 펠로우십, 장학금, 상, 학회 여비, 대회를 지위와 마감으로 거른다.">
+<meta property="og:url" content="https://brightjade.github.io/ai-opportunities-korea/">
+<meta property="og:image" content="https://brightjade.github.io/ai-opportunities-korea/preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231f54a0'/%3E%3Cpath d='M8 3l1.5 3.3 3.5.4-2.6 2.4.7 3.5L8 10.8l-3.1 1.8.7-3.5L3 6.7l3.5-.4z' fill='%23fff'/%3E%3C/svg%3E">
@@ -58,7 +65,7 @@
             <li><b>금액</b>: 한 사람이나 한 팀이 받을 수 있는 가장 큰 값을 2026-12-17 환율로 어림했다. 기간이 적혀 있으면 모두 더하고, 없으면 1년치로 셈한다. 컨소시엄이 나눠 쓰는 돈도 전체로 적혀 있다.</li>
             <li><b>준비</b>: 가벼움은 양식 한 장, 보통은 글 1~3쪽, 많음은 제안서나 결과물이다.</li>
             <li><b>날짜</b>: 모두 한국시간이다. "○월쯤"은 지난 회차로 미룬 때라 공고가 나면 바뀔 수 있다.</li>
-            <li><b>2차 자료</b>는 대학 공지나 기사로만 확인한 것이다. 표시가 없으면 공식 페이지나 관리되는 다른 목록에서 확인했다.</li>
+            <li><b>2차 자료</b>는 대학 공지나 기사로만 확인한 것이다. 표시가 없으면 공식 페이지나 공고문, 또는 관리되는 다른 목록에서 확인했다.</li>
             <li><b>별표와 숨김</b>은 지금 쓰는 브라우저에만 남는다. 다른 사람이나 다른 기기에는 보이지 않는다.</li>
           </ul>
         </details>
@@ -95,7 +102,7 @@ const NOAMT = {credits:"크레딧",compute:"GPU 시간",software:"무료 이용"
 const WHO = [["undergrad","학부"],["masters","석사"],["phd","박사"],["postdoc","포닥"],["faculty","교수"]];
 const WHEN = [["now","지금 신청 가능"],["next","다음 회차"],["shut","불확실·끝남"],["all","모두"]];
 const BY = {self:"본인이 직접 신청",advisor:"지도교수가 추천하거나 신청",department:"학과를 거쳐 신청",institution:"학교를 거쳐 신청",other:"신청 방법은 공고 확인"};
-const SRC = {official:"공식 페이지에서 확인",secondary:"대학 공지·기사 같은 2차 자료로 확인",list:"관리되는 다른 목록에서 가져옴"};
+const SRC = {official:"공식 페이지나 공고문에서 확인",secondary:"대학 공지·기사 같은 2차 자료로 확인",list:"관리되는 다른 목록에서 가져옴"};
 const LOAD = {low:["준비 가벼움",1],medium:["준비 보통",2],high:["준비 많음",3]};
 const ONLY = [
   ["grade","먼저 볼 것만",r => r.grade === "a"],

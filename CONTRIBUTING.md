@@ -33,7 +33,7 @@ python3 -m opps check && python3 -m unittest -q
 | `deadline`, `deadline_kind` | 공고에 적힌 마감만. 시각과 시간대를 알면 `2026-12-20T23:59:00-12:00`. 어디서 봤는지는 `official`이나 `list`(다른 목록) |
 | `typical_months`, `last_cycle`, `cadence` | 지난 회차로 미룬 마감 달과 근거. `yearly` `twice-yearly` `quarterly` `monthly` `biennial` `rolling` `once` `unknown` |
 | `effort` | `low` 양식 한 장, `medium` 글 1~3쪽, `high` 제안서나 결과물 |
-| `source`, `checked`, `recheck` | `official` `list` `secondary` `search-only`, 확인한 날, 마감을 다시 봐야 하는지 |
+| `source`, `checked`, `recheck` | `official`(프로그램 페이지나 주관 기관이 낸 공고문) `list` `secondary` `search-only`, 확인한 날, 마감을 다시 봐야 하는지 |
 | `grade` | AI 연구실에서의 쓸모. `a` 먼저 볼 것, `b` 볼 만한 것, 나머지는 빈칸. 한 분야(NLP, AI safety, 비전 등)에만 맞는 것은 좋아도 `b`까지다 |
 | `fields` | 한 분야에만 맞는 것이면 그 분야. `nlp` `vision` `speech` `robotics` `systems`(ML 시스템·하드웨어·HPC) `security` `software`(데이터베이스·네트워크·소프트웨어) `hci` `science`(의료·과학) `safety`. 분야를 안 가리면 빈 목록 |
 | `domestic` | 주는 곳이 국내 기관이면 `true` |
