@@ -14,6 +14,8 @@ python3 -m opps check && python3 -m unittest -q
 ## 넣는 기준
 
 - AI 연구자가 **지원하거나 신청해서** 무언가를 받는 것. 일반 채용, 유료 강의, 회사 창업 지원은 넣지 않는다.
+- **한 학교 구성원만 되는 것은 넣지 않는다.** 여러 학교가 해당되는 제도(예: 학교가 계약한 소프트웨어)는 학교 이름 없이 넣고, 내 학교가 되는지 확인하는 방법을 적는다.
+- **누가 읽어도 맞는 말로 적는다.** "우리 학교는 없다", "우리 연구실에 맞다"처럼 적는 사람의 사정은 쓰지 않는다.
 - 한국에서 안 되는 것도 유명하면 넣고 `korea`를 `no`로 둔다.
 - 공식 페이지를 직접 보고 적는다. 못 봤으면 `source`를 그대로 적는다.
 
@@ -32,6 +34,6 @@ python3 -m opps check && python3 -m unittest -q
 | `typical_months`, `last_cycle`, `cadence` | 지난 회차로 미룬 마감 달과 근거. `yearly` `twice-yearly` `quarterly` `monthly` `biennial` `rolling` `once` `unknown` |
 | `effort` | `low` 양식 한 장, `medium` 글 1~3쪽, `high` 제안서나 결과물 |
 | `source`, `checked`, `recheck` | `official` `list` `secondary` `search-only`, 확인한 날, 마감을 다시 봐야 하는지 |
-| `grade` | AI 연구실에서의 쓸모. `a` 먼저 볼 것, `b` 볼 만한 것, 나머지는 빈칸 |
+| `grade` | AI 연구실에서의 쓸모. `a` 먼저 볼 것, `b` 볼 만한 것, 나머지는 빈칸. 한 분야(NLP, AI safety, 비전 등)에만 맞는 것은 좋아도 `b`까지다 |
 | `topic`, `domestic` | AI safety·거버넌스면 `safety`. 주는 곳이 국내 기관이면 `true` |
 | `refs` | 다른 목록의 같은 항목. 스크립트가 채운다 |

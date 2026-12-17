@@ -3987,13 +3987,6 @@
 "11-01"
 ]
 },
-"kaist-caltech-kcgrf": {
-"http": 200,
-"link": "https://www.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=66550",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
-},
 "kaist-jang-young-sil": {
 "http": 200,
 "link": "https://mathsci.kaist.ac.kr/ko/xe/notice/10283478",
@@ -4007,13 +4000,6 @@
 "05-07",
 "06-25"
 ]
-},
-"kaist-math-dumyeong": {
-"http": 200,
-"link": "https://mathsci.kaist.ac.kr/ko/xe/notice/10285653",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
 },
 "kast-rising-scientist": {
 "http": 200,
@@ -4478,13 +4464,6 @@
 "signals": [
 "10-22"
 ]
-},
-"lgcns-kaist-scholarship": {
-"http": 200,
-"link": "https://cs.kaist.ac.kr/board/view?bbs_id=notice&bbs_sn=11925&page=1&skey=subject&svalue=&menu=83",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
 },
 "lightcone-commons": {
 "http": 200,
@@ -4962,13 +4941,6 @@
 "mit-global-seed-funds": {
 "http": 200,
 "link": "https://cis.mit.edu/opportunities/faculty/global-seed-funds/gsf-application",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
-},
-"mit-gsf-korea": {
-"http": 200,
-"link": "https://cis.mit.edu/opportunities/seed-funding/available-funds/gsf-korea",
 "reach": "ok",
 "seen": "2026-12-17",
 "signals": []
@@ -5628,13 +5600,6 @@
 "closed"
 ]
 },
-"nvidia-kaist-joint-lab": {
-"http": 200,
-"link": "https://nvidianews.nvidia.com/news/nvidia-and-kaist-launch-joint-ai-research-lab-to-accelerate-ai-innovation-in-korea",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
-},
 "oist-research-internship": {
 "http": 200,
 "link": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
@@ -5865,13 +5830,6 @@
 "04-15",
 "05-18"
 ]
-},
-"overleaf-kaist": {
-"http": 200,
-"link": "https://www.overleaf.com/edu/kaist",
-"reach": "ok",
-"seen": "2026-12-17",
-"signals": []
 },
 "owain-evans-fellowship": {
 "http": 200,
