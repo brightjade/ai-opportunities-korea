@@ -24,9 +24,9 @@ def run():
     repo = os.environ.get("REPO_URL", "")
     lists = ", ".join(f'<a href="{url}" target="_blank" rel="noopener">{html.escape(name)}</a>({html.escape(terms)})'
                       for key, (name, url, terms) in sources.CREDITS.items() if key in ("aisafety", "arf", "grants", "mlss"))
-    credits = f"다음 목록에서도 가져왔다: {lists}."
+    credits = f"다음 목록에서도 가져옴: {lists}."
     if repo:
-        credits += f' 데이터와 코드는 <a href="{repo}" target="_blank" rel="noopener">GitHub</a>에 있다. 빠진 것이나 틀린 것은 이슈로 알린다.'
+        credits += f' 데이터와 코드는 <a href="{repo}" target="_blank" rel="noopener">GitHub</a>에 있음. 빠진 것이나 틀린 것은 이슈로 제보받음.'
     parts = {
         "/*CSS*/": (data.ROOT / "site/style.css").read_text(encoding="utf-8"),
         "/*DATE*/": max(r["checked"] for r in rows),

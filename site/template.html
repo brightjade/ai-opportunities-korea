@@ -2,12 +2,12 @@
 <html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8">
-<title>AI 연구 지원 프로그램</title>
-<meta name="claude:search" content="AI 대학원 연구실이 쓸 수 있는 외부 지원 프로그램 목록. API·GPU 크레딧, 연구비, 펠로우십, 상, 학회 여비, 여름학교, 대회를 지위·신청 시기·종류·조건으로 거르고 추천·마감·금액·준비량으로 정렬한다. 별표로 골라 두고 월별 연간 일정도 본다. 기회 목록, 공모 달력, funding tracker.">
-<meta name="description" content="한국에서 낼 수 있는 AI 연구 지원을 모았다. API·GPU 크레딧, 연구비, 펠로우십, 장학금, 상, 학회 여비, 대회를 지위와 마감으로 거른다.">
+<title>한국 AI 연구자를 위한 지원 프로그램 목록</title>
+<meta name="claude:search" content="AI 대학원 연구실이 쓸 수 있는 외부 지원 프로그램 목록. API·GPU 크레딧, 연구비, 펠로우십, 상, 학회 여비, 여름학교, 대회를 지원 대상·접수 상태·종류·분야로 필터링하고 추천·마감·금액·준비량으로 정렬함. 즐겨찾기, 지원 완료, 월별 캘린더 있음. 기회 목록, 공모 달력, funding tracker.">
+<meta name="description" content="한국에서 신청할 수 있는 AI 연구 지원 모음. API·GPU 크레딧, 연구비, 펠로우십, 장학금, 상, 학회 여비, 대회를 지원 대상과 마감으로 찾음.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="한국 AI 연구자를 위한 지원 프로그램">
-<meta property="og:description" content="API·GPU 크레딧, 연구비, 펠로우십, 장학금, 상, 학회 여비, 대회를 지위와 마감으로 거른다.">
+<meta property="og:title" content="한국 AI 연구자를 위한 지원 프로그램 목록">
+<meta property="og:description" content="API·GPU 크레딧, 연구비, 펠로우십, 장학금, 상, 학회 여비, 대회를 지원 대상과 마감으로 찾음.">
 <meta property="og:url" content="https://brightjade.github.io/ai-opportunities-korea/">
 <meta property="og:image" content="https://brightjade.github.io/ai-opportunities-korea/preview.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,28 +21,28 @@
 <body>
 <div class="rh-wrap">
   <header class="head">
-    <h1>AI 연구 지원 프로그램</h1>
+    <h1>한국 AI 연구자를 위한 지원 프로그램 목록</h1>
     <button class="rh-theme" type="button" role="switch" aria-checked="false"><span class="rh-theme-track" aria-hidden="true"></span>어두운 화면</button>
-    <p>모은 <span id="m-all"></span>건 가운데 <b id="m-now"></b>건을 지금 신청할 수 있다. 지위와 종류로 좁히고, 낼 만한 것은 별표로 골라 둔다.</p>
   </header>
   <div class="bar">
-    <nav class="rh-tabs" aria-label="보기">
-      <a href="#list">고르기</a>
-      <a href="#saved">골라 둔 것 <span class="rh-num" id="n-saved"></span></a>
-      <a href="#year">연간 일정</a>
+    <nav class="rh-tabs" aria-label="메뉴">
+      <a href="#list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z"/></svg><span>홈</span></a>
+      <a href="#saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></svg><span>즐겨찾기 <span class="rh-num" id="n-saved"></span></span></a>
+      <a href="#applied"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.3 12.3 2.6 2.6 4.8-5.2"/></svg><span>지원 완료 <span class="rh-num" id="n-applied"></span></span></a>
+      <a href="#year"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg><span>캘린더</span></a>
     </nav>
   </div>
 
   <div class="layout" id="layout">
-    <aside class="side" id="side" aria-label="거르기">
-      <button class="fopen" type="button" id="fopen" aria-expanded="false" aria-controls="fbody"><span id="fopen-t">거르기</span></button>
+    <aside class="side" id="side" aria-label="필터">
+      <button class="fopen" type="button" id="fopen" aria-expanded="false" aria-controls="fbody"><span id="fopen-t">필터</span></button>
       <div class="fbody" id="fbody">
         <div>
-          <fieldset><legend>지위</legend><div class="whos" id="f-who"></div></fieldset>
-          <fieldset id="box-when"><legend>신청 시기</legend><div id="f-when"></div></fieldset>
+          <fieldset><legend>지원 대상</legend><div class="whos" id="f-who"></div></fieldset>
+          <fieldset id="box-when"><legend>접수 상태</legend><div id="f-when"></div></fieldset>
         </div>
-        <fieldset><legend>종류 (여러 개 가능)</legend><div id="f-kind"></div></fieldset>
-        <fieldset><legend>분야 (여러 개 가능)</legend><div id="f-field"></div></fieldset>
+        <fieldset><legend>종류</legend><div id="f-kind"></div></fieldset>
+        <fieldset><legend>분야</legend><div id="f-field"></div></fieldset>
         <fieldset><legend>조건</legend><div id="f-only"></div></fieldset>
       </div>
     </aside>
@@ -50,8 +50,8 @@
     <main>
       <div id="controls">
         <div class="tools">
-          <label class="rh-sr" for="f-q">찾기</label>
-          <input class="rh-input" id="f-q" type="search" placeholder="이름·기관·조건으로 찾기">
+          <label class="rh-sr" for="f-q">검색</label>
+          <input class="rh-input" id="f-q" type="search" placeholder="이름, 기관, 조건 검색">
           <div class="sorts" id="sorts"><span>정렬</span><div class="rh-seg" id="f-sort" role="group" aria-label="정렬"></div></div>
         </div>
         <div class="now" id="now" aria-live="polite"></div>
@@ -59,26 +59,31 @@
 
       <section class="view" data-view="list">
         <details class="how">
-          <summary>표시와 정렬 기준</summary>
+          <summary>표시·정렬 기준</summary>
           <ul>
-            <li><b>추천순</b>: AI 연구실에서의 쓸모를 Claude가 세 단계로 매겼다(먼저 볼 것, 볼 만한 것, 그 밖). 같은 단계에서는 지금 열려 있는지, 한국에서 되는지, 금액, 준비할 양을 더해 순서를 정한다. AI safety나 NLP처럼 한 분야에만 맞는 것은 좋아도 "볼 만한 것"에 두었다. 지원자 수나 조회수 같은 인기 자료는 구할 수 없어 쓰지 않았다.</li>
-            <li><b>금액</b>: 한 사람이나 한 팀이 받을 수 있는 가장 큰 값을 2026-12-17 환율로 어림했다. 기간이 적혀 있으면 모두 더하고, 없으면 1년치로 셈한다. 컨소시엄이 나눠 쓰는 돈도 전체로 적혀 있다.</li>
-            <li><b>준비</b>: 가벼움은 양식 한 장, 보통은 글 1~3쪽, 많음은 제안서나 결과물이다.</li>
-            <li><b>날짜</b>: 모두 한국시간이다. "○월쯤"은 지난 회차로 미룬 때라 공고가 나면 바뀔 수 있다.</li>
-            <li><b>2차 자료</b>는 대학 공지나 기사로만 확인한 것이다. 표시가 없으면 공식 페이지나 공고문, 또는 관리되는 다른 목록에서 확인했다.</li>
-            <li><b>별표와 숨김</b>은 지금 쓰는 브라우저에만 남는다. 다른 사람이나 다른 기기에는 보이지 않는다.</li>
+            <li><b>추천순</b>: AI 연구실에서의 쓸모를 Claude가 세 단계(추천, 볼 만함, 기타)로 매김. 같은 단계에서는 접수 상태, 한국 지원 가능 여부, 금액, 준비량을 더해 순서를 정함. AI Safety나 NLP처럼 한 분야에만 맞는 것은 좋아도 "볼 만함"에 둠. 지원자 수나 조회수 같은 인기 자료는 구할 수 없어 쓰지 않음.</li>
+            <li><b>금액</b>: 한 사람이나 한 팀이 받을 수 있는 가장 큰 값을 2026-12-17 환율로 어림함. 기간이 적혀 있으면 모두 더하고, 없으면 1년치로 계산함. 컨소시엄이 나눠 쓰는 돈도 전체 금액으로 적음.</li>
+            <li><b>준비</b>: 적음은 양식 한 장, 보통은 글 1~3쪽, 많음은 제안서나 결과물임.</li>
+            <li><b>날짜</b>: 모두 한국시간임. "○월쯤"은 지난 회차로 예상한 때라 공고가 나면 바뀔 수 있음.</li>
+            <li><b>2차 자료</b>는 대학 공지나 기사로만 확인한 것임. 표시가 없으면 공식 페이지나 공고문, 또는 관리되는 다른 목록에서 확인함.</li>
+            <li><b>즐겨찾기, 지원 완료, 숨김</b>은 지금 쓰는 브라우저에만 저장됨. 다른 사람이나 다른 기기에는 보이지 않음.</li>
           </ul>
         </details>
         <div id="list"></div>
       </section>
       <section class="view" data-view="saved" hidden>
-        <h2>골라 둔 것</h2>
-        <p class="rh-small">마감이 가까운 것부터 나온다. 이 브라우저에만 저장된다.</p>
+        <h2>즐겨찾기</h2>
+        <p class="rh-small">마감이 가까운 순서임. 이 브라우저에만 저장됨.</p>
         <div id="saved"></div>
       </section>
+      <section class="view" data-view="applied" hidden>
+        <h2>지원 완료</h2>
+        <p class="rh-small">홈과 캘린더에는 나오지 않음. 다음 회차에 다시 지원하려면 "지원 완료 취소"를 누르면 됨. 이 브라우저에만 저장됨.</p>
+        <div id="applied-list"></div>
+      </section>
       <section class="view" data-view="year" hidden>
-        <h2>해마다 열리는 것은 지난 회차의 달에 맞춰 준비한다</h2>
-        <p class="rh-small">막대를 누르면 그 달로 간다. 한 해에 여러 번 여는 프로그램은 여러 달에 나온다. 교내 선발이나 추천이 있는 것은 적힌 마감보다 몇 주 먼저 끝난다.</p>
+        <h2>캘린더</h2>
+        <p class="rh-small">막대를 누르면 그 달로 이동함. 1년에 여러 번 여는 프로그램은 여러 달에 나옴. 교내 선발이나 추천이 있는 것은 적힌 마감보다 몇 주 먼저 끝남.</p>
         <div class="months" id="months"></div>
         <p class="key"><span><i class="fix"></i>공고로 확인한 마감</span><span><i class="est"></i>지난 회차로 예상</span></p>
         <div id="year-list"></div>
@@ -87,8 +92,8 @@
   </div>
 
   <footer class="foot rh-small">
-    <p>/*DATE*/ 기준이다. 마감과 자격은 바뀔 수 있으니 신청 전에 프로그램 페이지에서 다시 확인한다. 로그인해야 보이는 교내 공지, 일반 채용과 인턴, 특정 국적만 받는 프로그램은 거의 넣지 않았다.</p>
-    <p>학생은 장학금·인건비와 겹쳐 받아도 되는지, 전문연구요원은 겸직과 해외 출장이 되는지 먼저 확인한다.</p>
+    <p>/*DATE*/ 기준임. 마감과 자격은 바뀔 수 있으니 신청 전에 프로그램 페이지에서 다시 확인할 것. 로그인해야 보이는 교내 공지, 일반 채용과 인턴, 특정 국적만 받는 프로그램은 거의 넣지 않음.</p>
+    <p>학생은 장학금·인건비와 겹쳐 받아도 되는지, 전문연구요원은 겸직과 해외 출장이 되는지 먼저 확인할 것.</p>
     <p>/*CREDITS*/</p>
   </footer>
 </div>
@@ -96,24 +101,26 @@
 <script>
 {
 const REPO = /*REPO*/;
-const KIND = {credits:["크레딧","a"],compute:["GPU·계산 자원","a"],software:["무료 도구","a"],grant:["연구비","b"],fellowship:["펠로우십·장학금","b"],award:["상","c"],competition:["대회","c"],travel:["학회 여비·봉사","d"],["early-career"]:["신진 연구자 행사","d"],school:["여름학교·교육","d"],service:["심사·운영 역할","e"]};
-const FIELD = {nlp:"NLP",vision:"비전·그래픽스",speech:"음성·오디오",robotics:"로봇",systems:"시스템·하드웨어",security:"보안",software:"DB·네트워크·SW",hci:"HCI",science:"의료·과학",safety:"AI safety",any:"분야 안 가림"};
+const KIND = {credits:["크레딧","a"],compute:["GPU·컴퓨팅","a"],software:["무료 도구","a"],grant:["연구비","b"],fellowship:["펠로우십·장학금","b"],award:["어워드","c"],competition:["대회·공모전","c"],travel:["학회 참가 지원","d"],["early-career"]:["신진 연구자 행사","d"],school:["여름학교·교육","d"],service:["심사·운영","e"]};
+/* 분야 이름은 학회에서 쓰는 영어로 통일한다. 한국어로 찾아도 나오게 FIELD_KO를 검색에만 쓴다. */
+const FIELD = {nlp:"NLP",vision:"Vision & Graphics",speech:"Speech & Audio",robotics:"Robotics",systems:"Systems & Hardware",security:"Security",software:"Software & DB",hci:"HCI",science:"Health & Science",safety:"AI Safety",any:"분야 무관"};
+const FIELD_KO = {nlp:"자연어처리",vision:"비전 그래픽스",speech:"음성 오디오",robotics:"로봇 로보틱스",systems:"시스템 하드웨어",security:"보안",software:"네트워크 sw 데이터베이스 소프트웨어",hci:"인간 컴퓨터 상호작용",science:"의료 과학",safety:"안전"};
 const NOAMT = {credits:"크레딧",compute:"GPU 시간",software:"무료 이용",grant:"금액 미정",fellowship:"금액 미정",award:"수상",competition:"상금 확인",travel:"여비·등록비",["early-career"]:"행사 참가",school:"교육",service:"경력"};
 const WHO = [["undergrad","학부"],["masters","석사"],["phd","박사"],["postdoc","포닥"],["faculty","교수"]];
-const WHEN = [["now","지금 신청 가능"],["next","다음 회차"],["shut","불확실·끝남"],["all","모두"]];
-const BY = {self:"본인이 직접 신청",advisor:"지도교수가 추천하거나 신청",department:"학과를 거쳐 신청",institution:"학교를 거쳐 신청",other:"신청 방법은 공고 확인"};
+const WHEN = [["all","전체"],["now","접수 중"],["next","접수 예정"],["shut","종료·미정"]];
+const BY = {self:"본인 신청",advisor:"지도교수 추천·신청",department:"학과를 통해 신청",institution:"학교를 통해 신청",other:"신청 방법은 공고 확인"};
 const SRC = {official:"공식 페이지나 공고문에서 확인",secondary:"대학 공지·기사 같은 2차 자료로 확인",list:"관리되는 다른 목록에서 가져옴"};
-const LOAD = {low:["준비 가벼움",1],medium:["준비 보통",2],high:["준비 많음",3]};
+const LOAD = {low:["준비 적음",1],medium:["준비 보통",2],high:["준비 많음",3]};
 const ONLY = [
-  ["grade","먼저 볼 것만",r => r.grade === "a"],
-  ["self","본인이 직접 신청",r => r.submitter === "self"],
-  ["low","준비 가벼운 것",r => r.effort === "low"],
+  ["grade","추천",r => r.grade === "a"],
+  ["self","본인 신청",r => r.submitter === "self"],
+  ["low","준비 적음",r => r.effort === "low"],
   ["big","1,000만 원 이상",r => r.krw >= 1e7],
   ["domestic","국내 기관",r => r.domestic],
   ["abroad","해외 기관",r => !r.domestic],
-  ["official","공식 페이지로 확인",r => r.source === "official" && !r.recheck],
-  ["sure","한국에서 되는 것만",r => r.korea === "yes"]];
-const SORT = [["rec","추천순"],["due","마감순"],["money","금액순"],["easy","준비 가벼운 순"],["name","이름순"]];
+  ["official","공식 확인",r => r.source === "official" && !r.recheck],
+  ["sure","한국 지원 가능",r => r.korea === "yes"]];
+const SORT = [["rec","추천순"],["due","마감순"],["money","금액순"],["easy","준비 적은 순"],["name","이름순"]];
 const D = JSON.parse(document.getElementById("data").textContent);
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -164,7 +171,7 @@ for (const r of D) {
   const first = r.slots.map(x => x.key).sort()[0];
   r.next = r.end && !r.past ? r.day : first ? Date.UTC(+first.slice(0, 4), +first.slice(5) - 1, 28) : FAR;
   r.for = w => r.who.includes(w) || r.who.includes("anyone") || w === "faculty" && r.who.includes("lab");
-  r.text = [r.name, r.org, r.gives, r.who_note, r.note, KIND[r.kind][0], ...r.fields.map(f => FIELD[f])].join(" ").toLowerCase();
+  r.text = [r.name, r.org, r.gives, r.who_note, r.note, KIND[r.kind][0], ...r.fields.flatMap(f => [FIELD[f], FIELD_KO[f]])].join(" ").toLowerCase();
   if (!r.fields.length) r.fields = ["any"];
   r.score = {a: 1000, b: 500}[r.grade] || 0;
   r.score += {now: 30, next: 8, shut: -30}[r.state] + {yes: 12, unclear: 0, no: -60}[r.korea]
@@ -187,7 +194,9 @@ const F = {
   only: (old.only || []).filter(k => ids(ONLY).includes(k)),
   no: old.no === true || old.kr === false,
   sort: ids(SORT).includes(old.sort) ? old.sort : "rec"};
-const mark = load("opportunities-marks", {});   /* id: 1 별표, -1 숨김 */
+const mark = load("opportunities-marks", {});   /* id: 1 별표, 2 지원함, -1 숨김 */
+const marked = n => D.filter(r => mark[r.id] === n);
+const browsable = r => mark[r.id] !== -1 && mark[r.id] !== 2;
 try { $("f-q").value = sessionStorage.getItem("opportunities-q") || ""; } catch (e) {}
 const PAGE = 40;
 let shown = PAGE;
@@ -203,25 +212,25 @@ function when(r, slot) {
   const box = (cls, big, small) => `<div class="when ${cls}"><strong>${big}</strong>${small || ""}</div>`;
   if (slot && !slot.day) return box("soft", `${+slot.key.slice(5)}월쯤`, "지난 회차 기준");
   if (r.end && !r.past) return box(r.left <= 7 ? "hot" : r.left <= 31 ? "warm" : "", r.left === 0 ? "오늘" : `D-${r.left}`, `${r.date.slice(2)}${r.time ? " " + r.time : ""}`);
-  if (r.state === "now") return r.status === "rolling" ? box("any", "상시", "언제든 신청") : box("any", "열림", "마감 안 적힘");
-  if (r.status === "ended") return box("soft", "끝남");
-  if (r.status === "paused") return box("soft", "멈춤");
-  if (r.state === "shut" && r.past) return box("soft", "마감됨");
-  if (r.typical_months.length) return box("soft", r.typical_months.length > 6 ? "달마다" : r.typical_months.length > 3 ? `한 해 ${r.typical_months.length}번` : est(r).join("·") + "월쯤", "다음 회차 예상");
-  return box("soft", r.state === "next" ? "공고 전" : "불확실");
+  if (r.state === "now") return r.status === "rolling" ? box("any", "상시", "언제든 신청") : box("any", "접수 중", "마감일 미기재");
+  if (r.status === "ended") return box("soft", "종료");
+  if (r.status === "paused") return box("soft", "중단");
+  if (r.state === "shut" && r.past) return box("soft", "마감");
+  if (r.typical_months.length) return box("soft", r.typical_months.length > 6 ? "매월" : r.typical_months.length > 3 ? `연 ${r.typical_months.length}회` : est(r).join("·") + "월쯤", "다음 회차 예상");
+  return box("soft", r.state === "next" ? "공고 전" : "미정");
 }
 function item(r, slot) {
   const pills = [];
-  if (r.korea === "no") pills.push(`<span class="rh-pill rh-pill--danger">한국에서 안 됨</span>`);
-  if (r.korea === "unclear") pills.push(`<span class="rh-pill rh-pill--warn">한국 가능 여부 확인</span>`);
+  if (r.korea === "no") pills.push(`<span class="rh-pill rh-pill--danger">한국 지원 불가</span>`);
+  if (r.korea === "unclear") pills.push(`<span class="rh-pill rh-pill--warn">한국 지원 미확인</span>`);
   if (r.submitter === "advisor") pills.push(`<span class="rh-pill">교수 추천·신청</span>`);
-  if (r.submitter === "institution" || r.submitter === "department") pills.push(`<span class="rh-pill">학교를 거쳐 신청</span>`);
+  if (r.submitter === "institution" || r.submitter === "department") pills.push(`<span class="rh-pill">학교를 통해 신청</span>`);
   if (r.recheck) pills.push(`<span class="rh-pill rh-pill--warn">마감 재확인</span>`);
   if (r.source === "secondary") pills.push(`<span class="rh-pill rh-pill--plan">2차 자료</span>`);
   const p = [];
   if (r.note) p.push(`<p><b>참고</b> ${esc(r.note)}</p>`);
   if (r.last_cycle) p.push(`<p><b>지난 회차</b> ${esc(r.last_cycle)}</p>`);
-  p.push(`<p><b>신청</b> ${BY[r.submitter] || BY.other} · ${SRC[r.source]}${r.via ? ": " + esc(r.via) : ""} (${esc(r.checked)})${REPO ? ` · <a href="${REPO}/issues/new?template=fix.yml&title=${encodeURIComponent("[고침] " + r.name)}&id=${encodeURIComponent(r.id)}" target="_blank" rel="noopener">틀린 것 알리기</a>` : ""}</p>`);
+  p.push(`<p><b>신청</b> ${BY[r.submitter] || BY.other} · ${SRC[r.source]}${r.via ? ": " + esc(r.via) : ""} (${esc(r.checked)})${REPO ? ` · <a href="${REPO}/issues/new?template=fix.yml&title=${encodeURIComponent("[고침] " + r.name)}&id=${encodeURIComponent(r.id)}" target="_blank" rel="noopener">오류 제보</a>` : ""}</p>`);
   const [label, n] = LOAD[r.effort], url = /^https?:/.test(r.link), m = mark[r.id];
   const whos = WHO.map(([k, t]) => `<i${r.for(k) ? ' class="y"' : ""}>${t}</i>`).join("");
   const eligible = WHO.filter(([k]) => r.for(k)).map(x => x[1]).join(", ");
@@ -229,10 +238,10 @@ function item(r, slot) {
 <div class="kind fam-${KIND[r.kind][1]}"><span class="sw"></span><b>${KIND[r.kind][0]}</b><span>${esc(r.org)}</span>${r.fields[0] === "any" ? "" : r.fields.map(f => `<em>${FIELD[f]}</em>`).join("")}</div>
 <div class="name">${url ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}${r.grade === "a" ? `<span class="rh-pill rh-pill--accent">추천</span>` : ""}</div>
 <div class="gives">${esc(r.gives)}</div>${r.who_note ? `<div class="cond">${esc(r.who_note)}</div>` : ""}
-<div class="marks"><span class="who" role="img" aria-label="대상: ${eligible}">${whos}</span><span class="load"><u aria-hidden="true">${[1, 2, 3].map(i => `<i${i <= n ? ' class="y"' : ""}></i>`).join("")}</u>${label}</span>${pills.join("")}<span class="acts"><button class="link" type="button" data-act="more" aria-expanded="false">자세히</button><button class="link" type="button" data-act="hide">${m === -1 ? "다시 보이기" : "숨기기"}</button></span></div>
+<div class="marks"><span class="who" role="img" aria-label="대상: ${eligible}">${whos}</span><span class="load"><u aria-hidden="true">${[1, 2, 3].map(i => `<i${i <= n ? ' class="y"' : ""}></i>`).join("")}</u>${label}</span>${pills.join("")}<span class="acts"><button class="link" type="button" data-act="more" aria-expanded="false">자세히</button><button class="link" type="button" data-act="applied">${m === 2 ? "지원 완료 취소" : "지원 완료"}</button>${m === 2 ? "" : `<button class="link" type="button" data-act="hide">${m === -1 ? "다시 보이기" : "숨기기"}</button>`}</span></div>
 <div class="more" hidden>${p.join("")}</div></div>
 <div class="money${r.krw ? "" : " none"}">${r.krw ? `<strong>${won(r.krw)}</strong>최대 기준` : `<strong>${NOAMT[r.kind]}</strong>`}</div>${when(r, slot)}
-<button class="star" type="button" data-act="star" aria-pressed="${m === 1}" aria-label="${esc(r.name)} 골라 두기">${m === 1 ? "★" : "☆"}</button></li>`;
+${m === 2 ? "" : `<button class="star" type="button" data-act="star" aria-pressed="${m === 1}" aria-label="${esc(r.name)} 즐겨찾기">${m === 1 ? "★" : "☆"}</button>`}</li>`;
 }
 const list = (rs, f) => `<ul class="list">${rs.map(f || (r => item(r))).join("")}</ul>`;
 const group = (t, n, id, sub) => `<h3 class="group"${id ? ` id="${id}"` : ""}>${t} <span class="rh-num">${n}</span>${sub ? `<small>${sub}</small>` : ""}</h3>`;
@@ -240,13 +249,13 @@ const group = (t, n, id, sub) => `<h3 class="group"${id ? ` id="${id}"` : ""}>${
 /* 정렬마다 순서와 묶음 */
 const byScore = (a, b) => b.score - a.score || a.name.localeCompare(b.name);
 const SORTS = {
-  rec: [byScore, r => r.grade === "a" ? "먼저 볼 것" : r.grade === "b" ? "볼 만한 것" : "그 밖"],
-  due: [(a, b) => a.next - b.next || byScore(a, b), r => { if (r.end && !r.past) return r.left <= 7 ? "7일 안" : r.left <= 31 ? "한 달 안" : r.left <= 92 ? "석 달 안" : "그 뒤"; return r.state === "now" ? "상시이거나 마감이 안 적힌 것" : r.next < FAR ? "지난 회차로 예상" : "때를 모르는 것"; }],
-  money: [(a, b) => (b.krw || 0) - (a.krw || 0) || byScore(a, b), r => !r.krw ? "금액이 안 적힌 것" : r.krw >= 1e8 ? "1억 원 이상" : r.krw >= 1e7 ? "1,000만~1억 원" : r.krw >= 1e6 ? "100만~1,000만 원" : "100만 원 미만"],
-  easy: [(a, b) => LOAD[a.effort][1] - LOAD[b.effort][1] || byScore(a, b), r => ({low: "가벼움: 양식 한 장", medium: "보통: 글 1~3쪽", high: "많음: 제안서나 결과물"}[r.effort])],
+  rec: [byScore, r => r.grade === "a" ? "추천" : r.grade === "b" ? "볼 만함" : "기타"],
+  due: [(a, b) => a.next - b.next || byScore(a, b), r => { if (r.end && !r.past) return r.left <= 7 ? "7일 이내" : r.left <= 31 ? "1개월 이내" : r.left <= 92 ? "3개월 이내" : "3개월 이후"; return r.state === "now" ? "상시·마감일 미기재" : r.next < FAR ? "지난 회차 기준 예상" : "시기 미정"; }],
+  money: [(a, b) => (b.krw || 0) - (a.krw || 0) || byScore(a, b), r => !r.krw ? "금액 미기재" : r.krw >= 1e8 ? "1억 원 이상" : r.krw >= 1e7 ? "1,000만~1억 원" : r.krw >= 1e6 ? "100만~1,000만 원" : "100만 원 미만"],
+  easy: [(a, b) => LOAD[a.effort][1] - LOAD[b.effort][1] || byScore(a, b), r => ({low: "적음: 양식 한 장", medium: "보통: 글 1~3쪽", high: "많음: 제안서나 결과물"}[r.effort])],
   name: [(a, b) => a.name.localeCompare(b.name), () => ""]};
 
-const view = () => ["saved", "year"].find(v => location.hash === "#" + v) || "list";
+const view = () => ["saved", "applied", "year"].find(v => location.hash === "#" + v) || "list";
 const words = () => $("f-q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
 /* skip에 적은 축은 빼고 거른다. 그 축의 건수를 셀 때 쓴다. */
 function pass(r, q, skip) {
@@ -255,42 +264,43 @@ function pass(r, q, skip) {
     && (skip === "kind" || !F.kind.length || F.kind.includes(r.kind))
     && (skip === "field" || !F.field.length || r.fields.some(f => F.field.includes(f)))
     && F.only.every(k => k === skip || ONLY.find(o => o[0] === k)[2](r))
-    && (F.no || r.korea !== "no") && mark[r.id] !== -1 && q.every(w => r.text.includes(w));
+    && (F.no || r.korea !== "no") && browsable(r) && q.every(w => r.text.includes(w));
 }
 const opt = (g, k, t, n, on, sw) => `<button class="opt ${sw ? "fam-" + sw : ""}" type="button" data-g="${g}" data-k="${k}" aria-pressed="${on}"${n === 0 ? " data-zero" : ""}>${sw ? `<span class="sw"></span>` : ""}${t}${n == null ? "" : `<span class="n">${n}</span>`}</button>`;
 
 /* 빈 화면에서는 무엇을 풀면 몇 건이 나오는지 알려 준다. 찾는 낱말은 그대로 둔다. */
 function empty(q) {
   const time = view() === "list" && F.when !== "all" ? D.filter(r => pass(r, q, "when")).length : 0;
-  const any = D.filter(r => mark[r.id] !== -1 && (view() !== "year" || r.slots.length) && q.every(w => r.text.includes(w))).length;
-  return `<div class="empty">맞는 것이 없다.${time ? `<button type="button" data-g="when" data-k="all">신청 시기와 상관없이 ${time}건 보기</button>` : any ? `<button type="button" data-g="wide">거르기를 모두 풀고 ${any}건 보기</button>` : `<button type="button" data-g="reset">처음으로</button>`}</div>`;
+  const any = D.filter(r => browsable(r) && (view() !== "year" || r.slots.length) && q.every(w => r.text.includes(w))).length;
+  return `<div class="empty">조건에 맞는 항목이 없음.${time ? `<button type="button" data-g="when" data-k="all">접수 상태와 상관없이 ${time}건 보기</button>` : any ? `<button type="button" data-g="wide">필터를 모두 풀고 ${any}건 보기</button>` : `<button type="button" data-g="reset">초기화</button>`}</div>`;
 }
 
 function draw() {
-  const q = words(), v = view(), count = (skip, f) => D.filter(r => pass(r, q, skip) && f(r)).length;
-  $("side").hidden = $("controls").hidden = v === "saved";
-  $("layout").classList.toggle("wide", v === "saved");
+  const q = words(), v = view(), mine = v === "saved" || v === "applied", count = (skip, f) => D.filter(r => pass(r, q, skip) && f(r)).length;
+  $("side").hidden = $("controls").hidden = mine;
+  $("layout").classList.toggle("wide", mine);
   $("box-when").hidden = $("sorts").hidden = v === "year";
   $("f-who").innerHTML = [["", "전체"], ...WHO].map(([k, t]) => `<button type="button" data-g="who" data-k="${k}" aria-pressed="${F.who === k}">${t}</button>`).join("");
   $("f-when").innerHTML = WHEN.map(([k, t]) => opt("when", k, t, count("when", r => k === "all" || r.state === k), F.when === k)).join("");
   $("f-kind").innerHTML = Object.entries(KIND).map(([k, [t, c]]) => opt("kind", k, t, count("kind", r => r.kind === k), F.kind.includes(k), c)).join("");
   $("f-field").innerHTML = Object.entries(FIELD).map(([k, t]) => opt("field", k, t, count("field", r => r.fields.includes(k)), F.field.includes(k))).join("");
-  $("f-only").innerHTML = ONLY.map(([k, t, f]) => opt("only", k, t, count(k, f), F.only.includes(k))).join("") + opt("no", "", "한국에서 안 되는 것도 보기", null, F.no);
+  $("f-only").innerHTML = ONLY.map(([k, t, f]) => opt("only", k, t, count(k, f), F.only.includes(k))).join("") + opt("no", "", "한국 지원 불가 포함", null, F.no);
   $("f-sort").innerHTML = SORT.map(([k, t]) => `<button type="button" data-g="sort" data-k="${k}" aria-pressed="${F.sort === k}">${t}</button>`).join("");
-  $("n-saved").textContent = D.filter(r => mark[r.id] === 1).length || "";
+  $("n-saved").textContent = marked(1).length || "";
+  $("n-applied").textContent = marked(2).length || "";
 
   const R = D.filter(r => pass(r, q));
   const chips = [];
-  const chip = (g, k, t) => chips.push(`<button class="chip" type="button" data-g="${g}" data-k="${k}" data-off aria-label="${t} 거르기 빼기">${t}</button>`);
+  const chip = (g, k, t) => chips.push(`<button class="chip" type="button" data-g="${g}" data-k="${k}" data-off aria-label="${t} 필터 해제">${t}</button>`);
   if (F.who) chip("who", "", WHO.find(x => x[0] === F.who)[1]);
   if (v !== "year" && F.when !== "all") chip("when", "all", WHEN.find(x => x[0] === F.when)[1]);
   F.kind.forEach(k => chip("kind", k, KIND[k][0]));
   F.field.forEach(k => chip("field", k, FIELD[k]));
   F.only.forEach(k => chip("only", k, ONLY.find(o => o[0] === k)[1]));
-  if (F.no) chip("no", "", "한국에서 안 되는 것 포함");
-  const hid = D.filter(r => mark[r.id] === -1).length;
-  $("now").innerHTML = `<b>${R.length}건</b>${chips.join("")}${chips.length > 1 || q.length ? `<button class="link" type="button" data-g="reset">처음으로</button>` : ""}${hid ? `<button class="link" type="button" data-g="unhide">숨긴 ${hid}건 되돌리기</button>` : ""}`;
-  $("fopen-t").textContent = chips.length ? `거르기 (${chips.length})` : "거르기";
+  if (F.no) chip("no", "", "한국 지원 불가 포함");
+  const hid = marked(-1).length;
+  $("now").innerHTML = `<b>${R.length}건</b>${chips.join("")}${chips.length > 1 || q.length ? `<button class="link" type="button" data-g="reset">초기화</button>` : ""}${hid ? `<button class="link" type="button" data-g="unhide">숨긴 ${hid}건 다시 보기</button>` : ""}`;
+  $("fopen-t").textContent = chips.length ? `필터 (${chips.length})` : "필터";
 
   if (v === "list") {
     const [cmp, name] = SORTS[F.sort], S = [...R].sort(cmp), size = {};
@@ -303,8 +313,12 @@ function draw() {
     $("list").innerHTML = html || empty(q);
   }
   if (v === "saved") {
-    const S = D.filter(r => mark[r.id] === 1).sort(SORTS.due[0]);
-    $("saved").innerHTML = S.length ? list(S) : `<div class="empty">아직 없다. "고르기"에서 ☆를 누르면 여기에 모인다.</div>`;
+    const S = marked(1).sort(SORTS.due[0]);
+    $("saved").innerHTML = S.length ? list(S) : `<div class="empty">아직 없음. 홈에서 ☆를 누르면 여기에 모임.</div>`;
+  }
+  if (v === "applied") {
+    const S = marked(2).sort(SORTS.due[0]);
+    $("applied-list").innerHTML = S.length ? list(S) : `<div class="empty">아직 없음. 지원한 프로그램에서 "지원 완료"를 누르면 여기로 옮겨짐.</div>`;
   }
   if (v === "year") {
     const rows = months.map(m => ({...m, rs: R.flatMap(r => r.slots.filter(s => s.key === m.key).map(s => ({r, s}))).sort((a, b) => (a.s.day || FAR) - (b.s.day || FAR) || byScore(a.r, b.r))}));
@@ -342,11 +356,11 @@ document.addEventListener("click", e => {
   if (b.id === "fopen") { b.setAttribute("aria-expanded", b.getAttribute("aria-expanded") !== "true"); return; }
   const li = b.closest(".item"), id = li?.dataset.id;
   if (b.dataset.act === "more") { const box = li.querySelector(".more"); box.hidden = !box.hidden; b.setAttribute("aria-expanded", !box.hidden); b.textContent = box.hidden ? "자세히" : "접기"; }
-  if (b.dataset.act === "star" || b.dataset.act === "hide") {
-    const to = b.dataset.act === "star" ? 1 : -1;
+  const to = {star: 1, applied: 2, hide: -1}[b.dataset.act];
+  if (to) {
     if (mark[id] === to) delete mark[id]; else mark[id] = to;
     save("opportunities-marks", mark);
-    if (to === 1 && view() !== "saved") { b.setAttribute("aria-pressed", mark[id] === 1); b.textContent = mark[id] === 1 ? "★" : "☆"; $("n-saved").textContent = D.filter(r => mark[r.id] === 1).length || ""; }
+    if (to === 1 && view() !== "saved") { b.setAttribute("aria-pressed", mark[id] === 1); b.textContent = mark[id] === 1 ? "★" : "☆"; $("n-saved").textContent = marked(1).length || ""; }
     else draw();
   }
 });
@@ -361,8 +375,6 @@ function showView() {
 }
 window.addEventListener("hashchange", () => { showView(); window.scrollTo(0, 0); });
 
-$("m-all").textContent = D.length;
-$("m-now").textContent = D.filter(r => r.state === "now" && r.korea !== "no").length;
 showView();
 const theme = document.querySelector(".rh-theme"), root = document.documentElement;
 const paint = () => theme.setAttribute("aria-checked", root.dataset.theme === "dark");

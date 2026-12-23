@@ -46,11 +46,12 @@ html { scroll-padding-top: 64px; }
 [hidden] { display: none !important; }
 .rh-wrap { max-width: 1200px; }
 button { font-family: var(--font-text); }
-.head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-2) var(--space-4); padding-top: calc(var(--space-5) + env(safe-area-inset-top, 0px)); }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); padding-block: calc(var(--space-5) + env(safe-area-inset-top, 0px)) var(--space-2); }
 .head h1 { margin: 0; }
-.head p { flex: 1 0 100%; margin: 0 0 var(--space-3); color: var(--ink-2); }
 .bar { position: sticky; top: 0; z-index: 3; padding-top: env(safe-area-inset-top, 0px); background: var(--surface); }
-.bar .rh-tabs a { padding-block: 12px; }
+.bar .rh-tabs a { display: inline-flex; align-items: center; gap: 6px; padding-block: 12px; }
+.bar .rh-tabs svg { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.bar .rh-tabs a[aria-current="page"] svg { fill: var(--accent-soft); }
 .layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: var(--space-6); align-items: start; padding-top: var(--space-4); }
 .layout.wide { grid-template-columns: minmax(0, 1fr); }
 
@@ -154,7 +155,8 @@ h3.group small { font: 400 13px/1.4 var(--font-text); color: var(--ink-3); }
   .whos button { min-height: 44px; } .opt { min-height: 40px; }
 }
 @media (max-width: 640px) {
-  .head h1 { font-size: 28px; } .head .rh-theme { font-size: 0; min-height: 36px; }
+  .head { flex-wrap: nowrap; } .head h1 { flex: 1 1 0; min-width: 0; font-size: 23px; line-height: 1.4; } .head .rh-theme { flex: none; } .head .rh-theme { font-size: 0; min-height: 36px; }
+  .bar .rh-tabs a { flex: 1 1 0; flex-direction: column; gap: 2px; padding: 8px 2px; font-size: 13px; } .bar .rh-tabs svg { width: 22px; height: 22px; }
   .tools .rh-input { flex-basis: 100%; min-height: 44px; font-size: 16px; }
   .sorts > span { display: none; }
   .sorts .rh-seg > button { min-height: 42px; padding-inline: 9px; }
